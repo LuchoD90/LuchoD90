@@ -123,29 +123,70 @@ Soy **consultor técnico-funcional** con foco en **datos y automatización de pr
 
 ## 🎓 Formación
 
-| Institución | Programa |
-|---|---|
-| Codo a Codo | Full Stack Python |
-| Digit@lers | Desarrollo Front End con React |
-| Fundación Formar | Full Stack con Node.js |
-| Alkemy y Ministerio de Trabajo | Proyecto integrador Front End |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🐍 Codo a Codo</h4>
+      <p>Full Stack Python</p>
+      <img src="https://skillicons.dev/icons?i=py,flask,mysql,html,css&theme=dark" height="32" alt="Python, Flask, MySQL, HTML, CSS" />
+    </td>
+    <td width="50%" valign="top">
+      <h4>⚛️ Digit@lers</h4>
+      <p>Desarrollo Front End con React</p>
+      <img src="https://skillicons.dev/icons?i=react,vite,js,css&theme=dark" height="32" alt="React, Vite, JavaScript, CSS" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🟢 Fundación Formar</h4>
+      <p>Full Stack con Node.js</p>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,js,html&theme=dark" height="32" alt="Node.js, Express, JavaScript, HTML" />
+    </td>
+    <td width="50%" valign="top">
+      <h4>🛒 Alkemy · Ministerio de Trabajo</h4>
+      <p>Proyecto integrador Front End</p>
+      <img src="https://skillicons.dev/icons?i=react,vite,bootstrap&theme=dark" height="32" alt="React, Vite, Bootstrap" />
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 📚 Ahora estoy aprendiendo
 
-- Automatización de procesos de negocio
-- SQL y modelado de datos
-- TypeScript y servicios en la nube
-- Buenas prácticas para herramientas internas: pruebas, auditoría y control de accesos
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <img src="https://skillicons.dev/icons?i=gcp&theme=dark" height="40" alt="Automatización" /><br />
+      <b>Automatización</b><br /><sub>Procesos de negocio de punta a punta</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="40" alt="SQL" /><br />
+      <b>SQL y modelado</b><br /><sub>Diseño de datos y consultas eficientes</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://skillicons.dev/icons?i=ts,cloudflare&theme=dark" height="40" alt="TypeScript y Cloudflare" /><br />
+      <b>TypeScript en la nube</b><br /><sub>Servicios livianos y seguros</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://skillicons.dev/icons?i=github&theme=dark" height="40" alt="Buenas prácticas" /><br />
+      <b>Buenas prácticas</b><br /><sub>Pruebas, auditoría y control de accesos</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 📫 Contacto
 
-<a href="https://github.com/LuchoD90"><img src="https://img.shields.io/badge/GitHub-LuchoD90-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-
 <div align="center">
+
+<a href="https://www.linkedin.com/in/luis-dick/"><img src="https://img.shields.io/badge/LinkedIn-Luis%20Dick-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn de Luis Dick" /></a>
+<a href="https://github.com/LuchoD90"><img src="https://img.shields.io/badge/GitHub-LuchoD90-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub de LuchoD90" /></a>
+
+<br /><br />
+
+<sub>¿Tenés un proceso manual que querés automatizar o un proyecto de datos? Escribime por LinkedIn.</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" alt="" />
 
