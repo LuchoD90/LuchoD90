@@ -184,15 +184,15 @@ Uso IA todos los días para desarrollar más rápido y para automatizar controle
 
 <div align="center">
 
-<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Resumen del perfil de LuchoD90" />
+<img src="./profile-summary-card-output/prussian/0-profile-details.svg" width="100%" alt="Resumen del perfil de LuchoD90" />
 
-<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" alt="Repositorios por lenguaje" />
-<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Lenguajes con más commits" />
+<img src="./profile-summary-card-output/prussian/1-repos-per-language.svg" width="49%" alt="Repositorios por lenguaje" />
+<img src="./profile-summary-card-output/prussian/2-most-commit-language.svg" width="49%" alt="Lenguajes con más commits" />
 
-<img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="Estadísticas de GitHub" />
-<img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" alt="Horarios con más actividad" />
+<img src="./profile-summary-card-output/prussian/3-stats.svg" width="49%" alt="Estadísticas de GitHub" />
+<img src="./profile-summary-card-output/prussian/4-productive-time.svg" width="49%" alt="Horarios con más actividad" />
 
-<img src="https://streak-stats.demolab.com?user=LuchoD90&theme=tokyonight&hide_border=true&background=0f2027&ring=2C9CDB&fire=2C9CDB&currStreakLabel=2C9CDB&locale=es" alt="Racha de contribuciones" />
+<img src="https://streak-stats.demolab.com?user=LuchoD90&hide_border=true&background=172F45&ring=38A0FF&fire=38A0FF&currStreakLabel=38A0FF&currStreakNum=BDDFFF&sideNums=BDDFFF&sideLabels=6E93B5&dates=6E93B5&stroke=6E93B5&locale=es" alt="Racha de contribuciones" />
 
 <sub>Las tarjetas se actualizan solas una vez por día.</sub>
 
