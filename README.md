@@ -78,6 +78,10 @@ Soy **consultor técnico-funcional** con foco en **datos y automatización de pr
 <table>
   <tr>
     <td align="center" width="96"><img src="https://cdn.simpleicons.org/sap/0FAAFF" width="48" height="48" alt="SAP Business One" /><br /><sub><b>SAP Business One</b></sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/mdi/file-chart.svg?color=%230FAAFF" width="48" height="48" alt="Crystal Reports" /><br /><sub><b>Crystal Reports</b></sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/mdi/cog-sync.svg?color=%230FAAFF" width="48" height="48" alt="B1UP" /><br /><sub><b>B1UP</b></sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/mdi/database-import.svg?color=%230FAAFF" width="48" height="48" alt="DTW" /><br /><sub><b>DTW</b></sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/mdi/api.svg?color=%230FAAFF" width="48" height="48" alt="Service Layer" /><br /><sub><b>Service Layer</b></sub></td>
     <td align="center" width="96"><img src="https://cdn.simpleicons.org/googleappsscript/4285F4" width="48" height="48" alt="Apps Script" /><br /><sub><b>Apps Script</b></sub></td>
     <td align="center" width="96"><img src="https://cdn.simpleicons.org/googlesheets/34A853" width="48" height="48" alt="Google Sheets" /><br /><sub><b>Google Sheets</b></sub></td>
   </tr>
