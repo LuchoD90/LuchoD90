@@ -27,37 +27,71 @@ Soy **consultor técnico-funcional** con foco en **datos y automatización de pr
 
 ## 🛠️ Tecnologías
 
+### 💬 Lenguajes
+
 <table>
   <tr>
-    <td align="center" width="140"><b>Lenguajes</b></td>
-    <td><img src="https://skillicons.dev/icons?i=js,ts,py,html,css&theme=dark" alt="JavaScript, TypeScript, Python, HTML, CSS" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,angular,bootstrap,vite&theme=dark" alt="React, Angular, Bootstrap, Vite" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,flask,cloudflare,workers&theme=dark" alt="Node.js, Express, Flask, Cloudflare, Cloudflare Workers" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Bases de datos</b></td>
-    <td><img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" alt="MySQL, PostgreSQL" />&nbsp;
-      <img src="https://img.shields.io/badge/SAP%20HANA-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP HANA" height="40" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>ERP y automatización</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/SAP%20Business%20One-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP Business One" />
-      <img src="https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white" alt="Google Apps Script" />
-      <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>Herramientas</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code" /></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" height="48" alt="JavaScript" /><br /><sub><b>JavaScript</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" height="48" alt="TypeScript" /><br /><sub><b>TypeScript</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="48" height="48" alt="Python" /><br /><sub><b>Python</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" height="48" alt="HTML" /><br /><sub><b>HTML</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" height="48" alt="CSS" /><br /><sub><b>CSS</b></sub></td>
   </tr>
 </table>
+
+### 🎨 Frontend
+
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" height="48" alt="React" /><br /><sub><b>React</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=angular&theme=dark" width="48" height="48" alt="Angular" /><br /><sub><b>Angular</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" width="48" height="48" alt="Bootstrap" /><br /><sub><b>Bootstrap</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vite&theme=dark" width="48" height="48" alt="Vite" /><br /><sub><b>Vite</b></sub></td>
+  </tr>
+</table>
+
+### 🔧 Backend y nube
+
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" height="48" alt="Node.js" /><br /><sub><b>Node.js</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=express&theme=dark" width="48" height="48" alt="Express" /><br /><sub><b>Express</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=flask&theme=dark" width="48" height="48" alt="Flask" /><br /><sub><b>Flask</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" width="48" height="48" alt="Cloudflare" /><br /><sub><b>Cloudflare</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=workers&theme=dark" width="48" height="48" alt="Workers" /><br /><sub><b>Workers</b></sub></td>
+  </tr>
+</table>
+
+### 🗄️ Bases de datos
+
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="48" height="48" alt="MySQL" /><br /><sub><b>MySQL</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="48" height="48" alt="PostgreSQL" /><br /><sub><b>PostgreSQL</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/sap/0FAAFF" width="48" height="48" alt="SAP HANA" /><br /><sub><b>SAP HANA</b></sub></td>
+  </tr>
+</table>
+
+### ⚙️ ERP y automatización
+
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/sap/0FAAFF" width="48" height="48" alt="SAP Business One" /><br /><sub><b>SAP Business One</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/googleappsscript/4285F4" width="48" height="48" alt="Apps Script" /><br /><sub><b>Apps Script</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/googlesheets/34A853" width="48" height="48" alt="Google Sheets" /><br /><sub><b>Google Sheets</b></sub></td>
+  </tr>
+</table>
+
+### 🧰 Herramientas
+
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" height="48" alt="Git" /><br /><sub><b>Git</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" height="48" alt="GitHub" /><br /><sub><b>GitHub</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" height="48" alt="VS Code" /><br /><sub><b>VS Code</b></sub></td>
+  </tr>
+</table>
+
 
 ---
 
@@ -115,7 +149,17 @@ Soy **consultor técnico-funcional** con foco en **datos y automatización de pr
 
 <div align="center">
 
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Resumen del perfil de LuchoD90" />
+
+<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" alt="Repositorios por lenguaje" />
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Lenguajes con más commits" />
+
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="Estadísticas de GitHub" />
+<img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" alt="Horarios con más actividad" />
+
 <img src="https://streak-stats.demolab.com?user=LuchoD90&theme=tokyonight&hide_border=true&background=0f2027&ring=2C9CDB&fire=2C9CDB&currStreakLabel=2C9CDB&locale=es" alt="Racha de contribuciones" />
+
+<sub>Las tarjetas se actualizan solas una vez por día.</sub>
 
 </div>
 
