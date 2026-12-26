@@ -36,6 +36,7 @@ Soy **consultor técnico-funcional** con foco en **datos y automatización de pr
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="48" height="48" alt="Python" /><br /><sub><b>Python</b></sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" height="48" alt="HTML" /><br /><sub><b>HTML</b></sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" height="48" alt="CSS" /><br /><sub><b>CSS</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=cs&theme=dark" width="48" height="48" alt="C#" /><br /><sub><b>C#</b></sub></td>
   </tr>
 </table>
 
@@ -89,6 +90,7 @@ Soy **consultor técnico-funcional** con foco en **datos y automatización de pr
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" height="48" alt="Git" /><br /><sub><b>Git</b></sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" height="48" alt="GitHub" /><br /><sub><b>GitHub</b></sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" height="48" alt="VS Code" /><br /><sub><b>VS Code</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=postman&theme=dark" width="48" height="48" alt="Postman" /><br /><sub><b>Postman</b></sub></td>
   </tr>
 </table>
 
@@ -107,9 +109,11 @@ Soy **consultor técnico-funcional** con foco en **datos y automatización de pr
 
 ### 🗄️ Consultor técnico-funcional · SAP Business One
 
-- Consultas **SQL**, vistas y procedimientos almacenados sobre **SAP HANA**.
-- Análisis técnico y funcional de requerimientos.
-- Soporte especializado y resolución de incidentes.
+- Implementaciones de punta a punta: relevamiento con usuarios clave, parametrización, pruebas, capacitación y soporte posterior.
+- Consultas, vistas y procedimientos **SQLScript sobre SAP HANA**, y reportes en **Crystal Reports**.
+- Automatización con **B1UP** y Transaction Notification; campos, tablas y objetos de usuario (UDF, UDT, UDO).
+- Migraciones y cargas masivas con **DTW**, e integraciones REST con **Service Layer** y Postman.
+- Resolución de incidencias funcionales y técnico-funcionales.
 
 ---
 
@@ -175,15 +179,15 @@ Soy **consultor técnico-funcional** con foco en **datos y automatización de pr
       <img src="https://skillicons.dev/icons?i=py,flask,mysql,html,css&theme=dark" height="32" alt="Python, Flask, MySQL, HTML, CSS" />
     </td>
     <td width="50%" valign="top">
-      <h4>⚛️ Digit@lers</h4>
-      <p>Desarrollo Front End con React</p>
+      <h4>⚛️ EducacionIT · Digit@lers</h4>
+      <p>Desarrollo Front End con React · 2023</p>
       <img src="https://skillicons.dev/icons?i=react,vite,js,css&theme=dark" height="32" alt="React, Vite, JavaScript, CSS" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🟢 Fundación Formar</h4>
-      <p>Full Stack con Node.js</p>
+      <h4>🟢 Digital House · Fundación Formar</h4>
+      <p>Desarrollo Full Stack con Node.js · 2023</p>
       <img src="https://skillicons.dev/icons?i=nodejs,express,js,html&theme=dark" height="32" alt="Node.js, Express, JavaScript, HTML" />
     </td>
     <td width="50%" valign="top">
