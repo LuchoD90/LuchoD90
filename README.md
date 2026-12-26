@@ -157,7 +157,7 @@ Soy **consultor técnico-funcional** con foco en **datos y automatización de pr
 <table>
   <tr>
     <td align="center" width="25%">
-      <img src="https://skillicons.dev/icons?i=gcp&theme=dark" height="40" alt="Automatización" /><br />
+      <img src="https://img.shields.io/badge/Apps%20Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white" height="40" alt="Google Apps Script" /><br />
       <b>Automatización</b><br /><sub>Procesos de negocio de punta a punta</sub>
     </td>
     <td align="center" width="25%">
