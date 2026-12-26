@@ -1,42 +1,155 @@
-# Hola, soy Luis Dick
+<div align="center">
 
-Consultor técnico-funcional con foco en datos y automatización de procesos.
-Tengo más de dos años de experiencia en SAP Business One (SAP HANA, SQL,
-vistas y procedimientos almacenados) y hoy desarrollo herramientas internas
-que automatizan el control de operaciones comerciales: tableros, sincronización
-de planillas y alertas.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Luis%20Dick&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Consultor%20t%C3%A9cnico-funcional%20%C2%B7%20Datos%20%C2%B7%20Automatizaci%C3%B3n%20%C2%B7%20Desarrollo%20web&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Luis Dick" />
 
-_Technical-functional consultant focused on data and process automation._
-_SQL · SAP HANA · Google Apps Script · TypeScript · React · Python._
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C9CDB&center=true&vCenter=true&width=650&lines=SQL+y+SAP+HANA;Automatizaci%C3%B3n+con+Google+Apps+Script;Tableros+operativos+y+alertas;Aplicaciones+web+con+React%2C+Node+y+Python" alt="SQL y SAP HANA · Automatización con Google Apps Script · Tableros operativos · Aplicaciones web" />
 
-## Qué hago
+<br />
 
-- Consultas SQL, vistas y procedimientos sobre SAP HANA.
-- Automatización con Google Apps Script y Google Sheets.
-- Tableros y servicios livianos con TypeScript y Cloudflare Workers.
-- Aplicaciones web con React, Node.js/Express y Python/Flask.
+<img src="https://img.shields.io/badge/Ubicaci%C3%B3n-Buenos%20Aires%2C%20Argentina-2c5364?style=flat-square" alt="Buenos Aires, Argentina" />
+<img src="https://img.shields.io/badge/Idioma-Espa%C3%B1ol-2c5364?style=flat-square" alt="Español" />
+<img src="https://img.shields.io/badge/Enfoque-Datos%20%26%20Automatizaci%C3%B3n-2C9CDB?style=flat-square" alt="Datos y automatización" />
 
-## Tecnologías
+</div>
 
-**Datos:** SQL · SAP HANA · SAP Business One · MySQL · PostgreSQL  
-**Automatización:** Google Apps Script · Google Sheets · Cloudflare Workers  
-**Lenguajes:** JavaScript · TypeScript · Python  
-**Web:** React · Angular · Node.js · Express · Flask · HTML · CSS · Bootstrap  
-**Herramientas:** Git · GitHub · Vite
+---
 
-## Proyectos destacados
+## 👋 Sobre mí
 
-| Proyecto | Qué es | Tecnologías |
-|---|---|---|
-| [ShopCart](https://github.com/LuchoD90/ShopCart) | Tienda online con carrito y checkout | React, Vite, React Bootstrap |
-| [PetCare: backend](https://github.com/LuchoD90/Crud-Python) | Sistema de turnos, usuarios y productos para una veterinaria | Python, Flask, MySQL |
-| [PetCare: sitio](https://github.com/LuchoD90/PetCare-Veterinaria) | Sitio de la veterinaria con formularios validados | HTML, CSS, JavaScript |
-| [Portfolio en React](https://github.com/LuchoD90/Porfolio-React) | Mi portfolio personal | React, Vite |
-| [Python avanzado](https://github.com/LuchoD90/Trabajo-Integrador-CAC) | Ejercicios de recursión, JSON y funciones | Python |
+Soy **consultor técnico-funcional** con foco en **datos y automatización de procesos**.
 
-## Formación
+- 🗄️ Más de dos años en **SAP Business One**: consultas **SQL**, vistas y procedimientos almacenados sobre **SAP HANA**, análisis técnico y resolución de incidentes.
+- ⚙️ Hoy desarrollo **herramientas internas que automatizan el control de operaciones comerciales**: tableros de seguimiento, sincronización de planillas, auditorías y alertas automáticas.
+- 💻 Armo aplicaciones web con **React, Node.js y Flask**, y servicios livianos con **TypeScript**.
+- 🌱 Me interesa convertir procesos manuales en sistemas confiables, simples de usar y fáciles de auditar.
 
-- Codo a Codo: Full Stack Python
-- Digit@lers: Desarrollo Front End con React
-- Fundación Formar: Full Stack con Node.js
-- Alkemy y Ministerio de Trabajo: Proyecto integrador Front End
+---
+
+## 🛠️ Tecnologías
+
+<table>
+  <tr>
+    <td align="center" width="140"><b>Lenguajes</b></td>
+    <td><img src="https://skillicons.dev/icons?i=js,ts,py,html,css&theme=dark" alt="JavaScript, TypeScript, Python, HTML, CSS" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,angular,bootstrap,vite&theme=dark" alt="React, Angular, Bootstrap, Vite" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,flask,cloudflare,workers&theme=dark" alt="Node.js, Express, Flask, Cloudflare, Cloudflare Workers" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Bases de datos</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" alt="MySQL, PostgreSQL" />&nbsp;
+      <img src="https://img.shields.io/badge/SAP%20HANA-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP HANA" height="40" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>ERP y automatización</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/SAP%20Business%20One-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP Business One" />
+      <img src="https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white" alt="Google Apps Script" />
+      <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Herramientas</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code" /></td>
+  </tr>
+</table>
+
+---
+
+## 💼 Experiencia
+
+### ⚙️ Automatización de operaciones comerciales
+
+- Web apps internas con **Google Apps Script** para centralizar y consultar planillas operativas.
+- Tableros para **monitorear sincronizaciones de datos** y detectar fallas a tiempo.
+- **Auditorías automáticas** y avisos por correo cuando algo no cuadra.
+- Servicios en **TypeScript sobre Cloudflare Workers**, con control de acceso por usuario.
+- Validación y limpieza de datos entre distintas fuentes.
+
+### 🗄️ Consultor técnico-funcional · SAP Business One
+
+- Consultas **SQL**, vistas y procedimientos almacenados sobre **SAP HANA**.
+- Análisis técnico y funcional de requerimientos.
+- Soporte especializado y resolución de incidentes.
+
+---
+
+## 🚀 Proyectos destacados
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛒 <a href="https://github.com/LuchoD90/ShopCart">ShopCart</a></h3>
+      <p>Tienda online con catálogo desde una API pública, login, carrito con cantidades y checkout con validación de tarjeta.</p>
+      <img src="https://skillicons.dev/icons?i=react,vite,bootstrap,js&theme=dark&perline=4" height="36" alt="React, Vite, Bootstrap, JavaScript" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🐾 PetCare</h3>
+      <p>Sistema full stack para una veterinaria: API con usuarios y roles, turnos y productos, y sitio con formularios validados. Trabajo grupal de Codo a Codo.</p>
+      <img src="https://skillicons.dev/icons?i=py,flask,mysql,html,css,js&theme=dark&perline=6" height="36" alt="Python, Flask, MySQL, HTML, CSS, JavaScript" />
+      <p><a href="https://github.com/LuchoD90/Crud-Python">Backend</a> · <a href="https://github.com/LuchoD90/PetCare-Veterinaria">Sitio</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>👤 <a href="https://github.com/LuchoD90/Porfolio-React">Portfolio en React</a></h3>
+      <p>Portfolio personal que carga perfil, experiencia, proyectos y skills desde una API REST de prueba.</p>
+      <img src="https://skillicons.dev/icons?i=react,vite,js,css&theme=dark&perline=4" height="36" alt="React, Vite, JavaScript, CSS" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🐍 <a href="https://github.com/LuchoD90/Trabajo-Integrador-CAC">Python avanzado</a></h3>
+      <p>Ejercicios integradores: funciones, recursión y lectura y escritura de JSON.</p>
+      <img src="https://skillicons.dev/icons?i=py&theme=dark" height="36" alt="Python" />
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📊 Actividad en GitHub
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=LuchoD90&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=2C9CDB&icon_color=2C9CDB&locale=es&count_private=true" height="165" alt="Estadísticas de GitHub de LuchoD90" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuchoD90&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=2C9CDB&locale=es" height="165" alt="Lenguajes más usados" />
+
+<img src="https://streak-stats.demolab.com?user=LuchoD90&theme=tokyonight&hide_border=true&background=0f2027&ring=2C9CDB&fire=2C9CDB&currStreakLabel=2C9CDB&locale=es" alt="Racha de contribuciones" />
+
+</div>
+
+---
+
+## 🎓 Formación
+
+| Institución | Programa |
+|---|---|
+| Codo a Codo | Full Stack Python |
+| Digit@lers | Desarrollo Front End con React |
+| Fundación Formar | Full Stack con Node.js |
+| Alkemy y Ministerio de Trabajo | Proyecto integrador Front End |
+
+---
+
+## 📚 Ahora estoy aprendiendo
+
+- Automatización de procesos de negocio
+- SQL y modelado de datos
+- TypeScript y servicios en la nube
+- Buenas prácticas para herramientas internas: pruebas, auditoría y control de accesos
+
+---
+
+## 📫 Contacto
+
+<a href="https://github.com/LuchoD90"><img src="https://img.shields.io/badge/GitHub-LuchoD90-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" alt="" />
+
+</div>
