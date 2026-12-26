@@ -264,9 +264,9 @@ Uso IA todos los días para desarrollar más rápido y para automatizar controle
 
 <p>Escribime y lo charlamos.</p>
 
-<a href="https://www.linkedin.com/in/luis-dick/"><img src="https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" width="260" alt="Conectemos en LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/luis-dick/"><img src="https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" width="281" alt="Conectemos en LinkedIn" /></a>
 &nbsp;
-<a href="https://github.com/LuchoD90"><img src="https://img.shields.io/badge/GitHub-Mis%20proyectos-181717?style=for-the-badge&logo=github&logoColor=white" width="260" alt="Mis proyectos en GitHub" /></a>
+<a href="https://github.com/LuchoD90"><img src="https://img.shields.io/badge/GitHub-Mis%20proyectos-181717?style=for-the-badge&logo=github&logoColor=white" width="315" alt="Mis proyectos en GitHub" /></a>
 
 <br />
 
