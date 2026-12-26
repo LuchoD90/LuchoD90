@@ -21,7 +21,7 @@ Soy **consultor técnico-funcional** con foco en **datos y automatización de pr
 - 🗄️ Más de dos años en **SAP Business One**: consultas **SQL**, vistas y procedimientos almacenados sobre **SAP HANA**, análisis técnico y resolución de incidentes.
 - ⚙️ Hoy desarrollo **herramientas internas que automatizan el control de operaciones comerciales**: tableros de seguimiento, sincronización de planillas, auditorías y alertas automáticas.
 - 💻 Armo aplicaciones web con **React, Node.js y Flask**, y servicios livianos con **TypeScript**.
-- 🤖 Uso **agentes de IA** (Claude y Codex) para acelerar el desarrollo y automatizar controles de datos.
+- 🤖 Uso **agentes de IA** (Claude, Codex, ChatGPT, Gemini y Copilot) para acelerar el desarrollo y automatizar controles de datos.
 - 🌱 Me interesa convertir procesos manuales en sistemas confiables, simples de usar y fáciles de auditar.
 
 ---
@@ -129,7 +129,10 @@ Uso IA todos los días para desarrollar más rápido y para automatizar controle
 <table>
   <tr>
     <td align="center" width="110"><img src="https://api.iconify.design/logos/claude-icon.svg" width="48" height="48" alt="Claude" /><br /><sub><b>Claude</b></sub></td>
-    <td align="center" width="110"><img src="https://api.iconify.design/simple-icons/openai.svg?color=%2310A37F" width="48" height="48" alt="ChatGPT y Codex" /><br /><sub><b>ChatGPT · Codex</b></sub></td>
+    <td align="center" width="110"><img src="https://api.iconify.design/simple-icons/openai.svg?color=%2310A37F" width="48" height="48" alt="ChatGPT" /><br /><sub><b>ChatGPT</b></sub></td>
+    <td align="center" width="110"><img src="https://api.iconify.design/simple-icons/openai.svg?color=%2310A37F" width="48" height="48" alt="Codex" /><br /><sub><b>Codex</b></sub></td>
+    <td align="center" width="110"><img src="https://api.iconify.design/logos/google-gemini.svg" width="48" height="48" alt="Gemini" /><br /><sub><b>Gemini</b></sub></td>
+    <td align="center" width="110"><img src="https://api.iconify.design/simple-icons/githubcopilot.svg?color=%236E40C9" width="48" height="48" alt="GitHub Copilot" /><br /><sub><b>GitHub Copilot</b></sub></td>
     <td align="center" width="110"><img src="https://api.iconify.design/mdi/robot-outline.svg?color=%232C9CDB" width="48" height="48" alt="Agentes de IA" /><br /><sub><b>Agentes de IA</b></sub></td>
     <td align="center" width="110"><img src="https://api.iconify.design/mdi/whatsapp.svg?color=%2325D366" width="48" height="48" alt="Alertas por WhatsApp" /><br /><sub><b>Alertas por WhatsApp</b></sub></td>
   </tr>
@@ -137,7 +140,7 @@ Uso IA todos los días para desarrollar más rápido y para automatizar controle
 
 **Qué estoy haciendo con IA:**
 
-- 🧑‍💻 **Desarrollo asistido:** trabajo con agentes de Claude y con Codex para escribir, revisar y probar código de web apps en Apps Script y servicios en Cloudflare Workers.
+- 🧑‍💻 **Desarrollo asistido:** trabajo con agentes de Claude y Codex, y con ChatGPT, Gemini y GitHub Copilot, para escribir, revisar y probar código de web apps en Apps Script y servicios en Cloudflare Workers.
 - 🔎 **Auditoría automática de datos:** agentes que revisan las sincronizaciones entre planillas y sistemas, y detectan faltantes, duplicados o errores de carga.
 - 📲 **Avisos inteligentes:** reportes y alertas por WhatsApp, con IA como apoyo para revisar resultados y explicar qué falló.
 - ⚡ **Prototipos rápidos:** paso de una idea a una herramienta interna usable en días, con pruebas y revisión humana antes de ponerla en uso.
