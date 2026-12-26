@@ -8,7 +8,7 @@
 
 <img src="https://img.shields.io/badge/Ubicaci%C3%B3n-Buenos%20Aires%2C%20Argentina-2c5364?style=flat-square" alt="Buenos Aires, Argentina" />
 <img src="https://img.shields.io/badge/Idioma-Espa%C3%B1ol-2c5364?style=flat-square" alt="Español" />
-<img src="https://img.shields.io/badge/Enfoque-Datos%20%26%20Automatizaci%C3%B3n-2C9CDB?style=flat-square" alt="Datos y automatización" />
+<img src="https://img.shields.io/badge/Enfoque-Datos%20y%20automatizaci%C3%B3n-2C9CDB?style=flat-square" alt="Datos y automatización" />
 
 </div>
 
@@ -106,7 +106,7 @@ Soy **consultor técnico-funcional** con foco en **datos y automatización de pr
 
 ### ⚙️ Automatización de operaciones comerciales
 
-- Web apps internas con **Google Apps Script** para centralizar y consultar planillas operativas.
+- Aplicaciones web internas con **Google Apps Script** para centralizar y consultar planillas operativas.
 - Tableros para **monitorear sincronizaciones de datos** y detectar fallas a tiempo.
 - **Auditorías automáticas** y avisos por correo cuando algo no cuadra.
 - Servicios en **TypeScript sobre Cloudflare Workers**, con control de acceso por usuario.
@@ -115,7 +115,7 @@ Soy **consultor técnico-funcional** con foco en **datos y automatización de pr
 ### 🗄️ Consultor técnico-funcional · SAP Business One
 
 - Implementaciones de punta a punta: relevamiento con usuarios clave, parametrización, pruebas, capacitación y soporte posterior.
-- Consultas, vistas y procedimientos **SQLScript sobre SAP HANA**, y reportes en **Crystal Reports**.
+- Consultas, vistas y procedimientos en **SQLScript sobre SAP HANA**, y reportes en **Crystal Reports**.
 - Automatización con **B1UP** y Transaction Notification; campos, tablas y objetos de usuario (UDF, UDT, UDO).
 - Migraciones y cargas masivas con **DTW**, e integraciones REST con **Service Layer** y Postman.
 - Resolución de incidencias funcionales y técnico-funcionales.
@@ -140,10 +140,10 @@ Uso IA todos los días para desarrollar más rápido y para automatizar controle
 
 **Qué estoy haciendo con IA:**
 
-- 🧑‍💻 **Desarrollo asistido:** trabajo con agentes de Claude y Codex, y con ChatGPT, Gemini y GitHub Copilot, para escribir, revisar y probar código de web apps en Apps Script y servicios en Cloudflare Workers.
+- 🧑‍💻 **Desarrollo asistido:** trabajo con agentes de Claude y Codex, y con ChatGPT, Gemini y GitHub Copilot, para escribir, revisar y probar código de aplicaciones web en Apps Script y servicios en Cloudflare Workers.
 - 🔎 **Auditoría automática de datos:** agentes que revisan las sincronizaciones entre planillas y sistemas, y detectan faltantes, duplicados o errores de carga.
 - 📲 **Avisos inteligentes:** reportes y alertas por WhatsApp, con IA como apoyo para revisar resultados y explicar qué falló.
-- ⚡ **Prototipos rápidos:** paso de una idea a una herramienta interna usable en días, con pruebas y revisión humana antes de ponerla en uso.
+- ⚡ **Prototipos rápidos:** paso de una idea a una herramienta interna lista para usar en días, con pruebas y revisión humana antes de ponerla en uso.
 - 🔐 **Con criterio:** trabajo con datos de prueba y sin exponer información sensible.
 
 ---
@@ -154,7 +154,7 @@ Uso IA todos los días para desarrollar más rápido y para automatizar controle
   <tr>
     <td width="50%" valign="top">
       <h3>🛒 <a href="https://github.com/LuchoD90/ShopCart">ShopCart</a></h3>
-      <p>Tienda online con catálogo desde una API pública, login, carrito con cantidades y checkout con validación de tarjeta.</p>
+      <p>Tienda online con catálogo desde una API pública, inicio de sesión, carrito con cantidades y pago con validación de tarjeta.</p>
       <img src="https://skillicons.dev/icons?i=react,vite,bootstrap,js&theme=dark&perline=4" height="36" alt="React, Vite, Bootstrap, JavaScript" />
     </td>
     <td width="50%" valign="top">
@@ -166,8 +166,8 @@ Uso IA todos los días para desarrollar más rápido y para automatizar controle
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>👤 <a href="https://github.com/LuchoD90/Porfolio-React">Portfolio en React</a></h3>
-      <p>Portfolio personal que carga perfil, experiencia, proyectos y skills desde una API REST de prueba.</p>
+      <h3>👤 <a href="https://github.com/LuchoD90/Porfolio-React">Porfolio en React</a></h3>
+      <p>Porfolio personal que carga perfil, experiencia, proyectos y habilidades desde una API REST de prueba.</p>
       <img src="https://skillicons.dev/icons?i=react,vite,js,css&theme=dark&perline=4" height="36" alt="React, Vite, JavaScript, CSS" />
     </td>
     <td width="50%" valign="top">
@@ -206,24 +206,24 @@ Uso IA todos los días para desarrollar más rápido y para automatizar controle
   <tr>
     <td width="50%" valign="top">
       <h4>🐍 Codo a Codo</h4>
-      <p>Full Stack Python</p>
+      <p>Full stack con Python</p>
       <img src="https://skillicons.dev/icons?i=py,flask,mysql,html,css&theme=dark" height="32" alt="Python, Flask, MySQL, HTML, CSS" />
     </td>
     <td width="50%" valign="top">
-      <h4>⚛️ EducacionIT · Digit@lers</h4>
-      <p>Desarrollo Front End con React · 2023</p>
+      <h4>⚛️ EducaciónIT · Digit@lers</h4>
+      <p>Desarrollo frontend con React · 2023</p>
       <img src="https://skillicons.dev/icons?i=react,vite,js,css&theme=dark" height="32" alt="React, Vite, JavaScript, CSS" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>🟢 Digital House · Fundación Formar</h4>
-      <p>Desarrollo Full Stack con Node.js · 2023</p>
+      <p>Desarrollo full stack con Node.js · 2023</p>
       <img src="https://skillicons.dev/icons?i=nodejs,express,js,html&theme=dark" height="32" alt="Node.js, Express, JavaScript, HTML" />
     </td>
     <td width="50%" valign="top">
       <h4>🛒 Alkemy · Ministerio de Trabajo</h4>
-      <p>Proyecto integrador Front End</p>
+      <p>Proyecto integrador de frontend</p>
       <img src="https://skillicons.dev/icons?i=react,vite,bootstrap&theme=dark" height="32" alt="React, Vite, Bootstrap" />
     </td>
   </tr>
@@ -235,21 +235,21 @@ Uso IA todos los días para desarrollar más rápido y para automatizar controle
 
 <table>
   <tr>
-    <td align="center" width="25%">
-      <img src="https://img.shields.io/badge/Apps%20Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white" height="40" alt="Google Apps Script" /><br />
-      <b>Automatización</b><br /><sub>Procesos de negocio de punta a punta</sub>
+    <td align="center" width="25%" valign="top">
+      <img src="https://api.iconify.design/mdi/robot-outline.svg?color=%232C9CDB" width="48" height="48" alt="Agentes de IA" /><br /><br />
+      <b>Agentes de IA</b><br /><sub>Flujos con Claude y Codex que revisan datos, prueban código y avisan cuando algo falla</sub>
     </td>
-    <td align="center" width="25%">
-      <img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="40" alt="SQL" /><br />
-      <b>SQL y modelado</b><br /><sub>Diseño de datos y consultas eficientes</sub>
+    <td align="center" width="25%" valign="top">
+      <img src="https://cdn.simpleicons.org/googleappsscript/4285F4" width="48" height="48" alt="Google Apps Script" /><br /><br />
+      <b>Automatización de procesos</b><br /><sub>Apps Script de punta a punta: disparadores, auditorías y reportes automáticos</sub>
     </td>
-    <td align="center" width="25%">
-      <img src="https://skillicons.dev/icons?i=ts,cloudflare&theme=dark" height="40" alt="TypeScript y Cloudflare" /><br />
-      <b>TypeScript en la nube</b><br /><sub>Servicios livianos y seguros</sub>
+    <td align="center" width="25%" valign="top">
+      <img src="https://cdn.simpleicons.org/cloudflareworkers/F38020" width="48" height="48" alt="Cloudflare Workers" /><br /><br />
+      <b>TypeScript en la nube</b><br /><sub>Servicios en Cloudflare Workers con control de acceso y pruebas</sub>
     </td>
-    <td align="center" width="25%">
-      <img src="https://skillicons.dev/icons?i=github&theme=dark" height="40" alt="Buenas prácticas" /><br />
-      <b>Buenas prácticas</b><br /><sub>Pruebas, auditoría y control de accesos</sub>
+    <td align="center" width="25%" valign="top">
+      <img src="https://cdn.simpleicons.org/postgresql/4169E1" width="48" height="48" alt="PostgreSQL" /><br /><br />
+      <b>Modelado de datos</b><br /><sub>Diseño de bases y consultas SQL eficientes y fáciles de mantener</sub>
     </td>
   </tr>
 </table>
@@ -260,12 +260,15 @@ Uso IA todos los días para desarrollar más rápido y para automatizar controle
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/luis-dick/"><img src="https://img.shields.io/badge/LinkedIn-Luis%20Dick-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn de Luis Dick" /></a>
-<a href="https://github.com/LuchoD90"><img src="https://img.shields.io/badge/GitHub-LuchoD90-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub de LuchoD90" /></a>
+<h3>¿Tenés un proceso manual para automatizar o un proyecto de datos?</h3>
+
+<p>Escribime y lo charlamos.</p>
+
+<a href="https://www.linkedin.com/in/luis-dick/"><img src="https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="48" alt="Conectemos en LinkedIn" /></a>
+&nbsp;
+<a href="https://github.com/LuchoD90"><img src="https://img.shields.io/badge/GitHub-Mis%20proyectos-181717?style=for-the-badge&logo=github&logoColor=white" height="48" alt="Mis proyectos en GitHub" /></a>
 
 <br /><br />
-
-<sub>¿Tenés un proceso manual que querés automatizar o un proyecto de datos? Escribime por LinkedIn.</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" alt="" />
 
