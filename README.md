@@ -129,7 +129,7 @@ Uso IA todos los días para desarrollar más rápido y para automatizar controle
 <table>
   <tr>
     <td align="center" width="110"><img src="https://api.iconify.design/logos/claude-icon.svg" width="48" height="48" alt="Claude" /><br /><sub><b>Claude</b></sub></td>
-    <td align="center" width="110"><img src="https://api.iconify.design/simple-icons/openai.svg?color=%23ffffff" width="48" height="48" alt="ChatGPT y Codex" /><br /><sub><b>ChatGPT · Codex</b></sub></td>
+    <td align="center" width="110"><img src="https://api.iconify.design/simple-icons/openai.svg?color=%2310A37F" width="48" height="48" alt="ChatGPT y Codex" /><br /><sub><b>ChatGPT · Codex</b></sub></td>
     <td align="center" width="110"><img src="https://api.iconify.design/mdi/robot-outline.svg?color=%232C9CDB" width="48" height="48" alt="Agentes de IA" /><br /><sub><b>Agentes de IA</b></sub></td>
     <td align="center" width="110"><img src="https://api.iconify.design/mdi/whatsapp.svg?color=%2325D366" width="48" height="48" alt="Alertas por WhatsApp" /><br /><sub><b>Alertas por WhatsApp</b></sub></td>
   </tr>
