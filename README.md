@@ -115,9 +115,6 @@ Soy **consultor técnico-funcional** con foco en **datos y automatización de pr
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=LuchoD90&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=2C9CDB&icon_color=2C9CDB&locale=es&count_private=true" height="165" alt="Estadísticas de GitHub de LuchoD90" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuchoD90&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=2C9CDB&locale=es" height="165" alt="Lenguajes más usados" />
-
 <img src="https://streak-stats.demolab.com?user=LuchoD90&theme=tokyonight&hide_border=true&background=0f2027&ring=2C9CDB&fire=2C9CDB&currStreakLabel=2C9CDB&locale=es" alt="Racha de contribuciones" />
 
 </div>
