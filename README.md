@@ -16,13 +16,13 @@
 
 ## 👋 Sobre mí
 
-Transformo necesidades de negocio en **soluciones de automatización, sistemas de datos e integraciones**, combinando desarrollo de software, inteligencia artificial y experiencia técnico-funcional en ERP.
+Transformo necesidades de negocio en **soluciones de automatización, sistemas de datos e integraciones**. Combino el desarrollo de software, la inteligencia artificial y la experiencia técnico-funcional en ERP.
 
 - 🗄️ Experiencia previa como consultor técnico-funcional de **SAP Business One** en SEIDOR: consultas **SQL**, vistas y procedimientos almacenados sobre **SAP HANA**, análisis técnico y resolución de incidentes.
-- ⚙️ Actualmente desarrollo **automatizaciones para operaciones comerciales**: sincronización de fuentes, conciliación y auditoría de registros, tableros de seguimiento, reportes programados y alertas por **Gmail y WhatsApp**.
+- ⚙️ Actualmente, desarrollo **soluciones de automatización para operaciones comerciales** que incluyen la sincronización de fuentes, la conciliación y auditoría de registros, la creación de tableros de seguimiento y el envío de reportes y alertas por **Gmail y WhatsApp**.
 - 💻 Desarrollo aplicaciones y servicios web con **React, Node.js, Flask y TypeScript**; también cuento con experiencia en proyectos con **C# y .NET**.
-- 🤖 Diseño e integro **agentes de IA y modelos de lenguaje**, tanto mediante servicios cloud como con inferencia local en máquinas virtuales, para asistir el desarrollo, coordinar tareas y revisar datos con controles de seguridad.
-- 🌱 Mi enfoque es convertir procesos manuales en sistemas confiables, fáciles de mantener y auditar. Me interesa colaborar en proyectos que combinen tecnología, datos y mejora de procesos empresariales.
+- 🤖 Diseño e integro **agentes de IA y modelos de lenguaje**, tanto en la nube como mediante inferencia local en máquinas virtuales, para asistir en el desarrollo, coordinar tareas y revisar datos con controles de seguridad.
+- 🌱 Mi enfoque es convertir procesos manuales en sistemas confiables, fáciles de mantener y de auditar. Me interesa colaborar en proyectos que combinen tecnología, datos y mejora de procesos empresariales.
 
 ---
 
@@ -144,25 +144,25 @@ Transformo necesidades de negocio en **soluciones de automatización, sistemas d
 
 - Aplicaciones web internas con **Google Apps Script** para centralizar y consultar planillas operativas.
 - Tableros para **monitorear sincronizaciones de datos** y detectar fallas a tiempo.
-- **Auditorías automáticas, conciliación de registros y alertas** por diferencias o fallas, con avisos y reportes programados por **Gmail y WhatsApp** (incluidos archivos adjuntos).
+- **Auditorías automáticas y conciliación de registros**, con alertas ante diferencias o fallas y reportes programados por **Gmail y WhatsApp**, incluidos archivos adjuntos.
 - Servicios en **TypeScript sobre Cloudflare Workers** con Hono, control de acceso por usuario y pruebas automatizadas con Vitest.
 - Validación y limpieza de datos entre distintas fuentes: detección de duplicados, faltantes e inconsistencias, preservación de registros y seguimiento de incidencias.
-- Integración de servicios mediante **APIs REST y webhooks**, automatización de flujos con **Make**, procesamiento de Excel y Google Sheets, y despliegues en entornos de prueba con Docker, GitHub Actions y servicios en la nube.
-- Diseño de agentes y flujos con IA para asistir controles, reportes y coordinación operativa, aplicando permisos acotados, trazabilidad, validación previa y supervisión humana.
+- Integración de servicios mediante **API REST y webhooks**, automatización de flujos con **Make**, procesamiento de datos en Excel y Google Sheets y despliegues en entornos de prueba con Docker, GitHub Actions y servicios en la nube.
+- Diseño de agentes y flujos con IA para facilitar los controles, los reportes y la coordinación operativa, aplicando permisos acotados, trazabilidad, validación previa y supervisión humana.
 
 ### 🗄️ Consultor técnico-funcional · SAP Business One (experiencia previa)
 
 - Relevamiento de requerimientos, parametrización, pruebas funcionales, acompañamiento a usuarios y soporte técnico-funcional.
-- Consultas, vistas y procedimientos en **SQLScript sobre SAP HANA**, y reportes en **Crystal Reports**.
+- Consultas, vistas y procedimientos en **SQLScript sobre SAP HANA** y reportes en **Crystal Reports**.
 - Automatización con **B1UP** y Transaction Notification; campos, tablas y objetos de usuario (UDF, UDT, UDO).
-- Migraciones y cargas masivas con **DTW**, e integraciones REST con **Service Layer** y Postman.
+- Migraciones y cargas masivas con **DTW** e integraciones REST con **Service Layer** y Postman.
 - Resolución de incidencias funcionales y técnico-funcionales.
 
 ---
 
 ## 🤖 Inteligencia artificial aplicada
 
-Aplico **IA generativa y agentes inteligentes** al desarrollo de software, la integración de sistemas y la automatización operativa. Combino modelos en la nube y ejecución bajo demanda en máquinas virtuales, con atención a la precisión, seguridad y calidad de los datos.
+Aplico **IA generativa y agentes inteligentes** al desarrollo de software, la integración de sistemas y la automatización operativa. Combino modelos en la nube y ejecución bajo demanda en máquinas virtuales, con especial atención a la precisión, la seguridad y la calidad de los datos.
 
 <table width="100%">
   <tr>
@@ -185,12 +185,12 @@ Aplico **IA generativa y agentes inteligentes** al desarrollo de software, la in
 
 **Aplicaciones y líneas de trabajo:**
 
-- 🧑‍💻 **Desarrollo asistido por IA:** diseño, implementación, revisión y pruebas de aplicaciones web, servicios, APIs y scripts utilizando Claude, Codex, ChatGPT, Gemini y GitHub Copilot.
-- 🔎 **Auditoría y monitoreo de datos:** controles de sincronización, detección de faltantes y duplicados, conciliación entre sistemas y seguimiento de incidencias con evidencia verificable.
+- 🧑‍💻 **Desarrollo asistido por IA:** diseño, implementación, revisión y pruebas de aplicaciones web, servicios, API y scripts con Claude, Codex, ChatGPT, Gemini y GitHub Copilot.
+- 🔎 **Auditoría y monitoreo de datos:** controles de sincronización, detección de faltantes y duplicados, conciliación entre sistemas y seguimiento de incidencias con evidencias verificables.
 - 📲 **Automatización de comunicaciones:** generación y envío programado de reportes, archivos Excel y alertas por Gmail y WhatsApp, con validación de resultados y prevención de envíos duplicados.
 - ⚡ **Orquestación de agentes:** desarrollo de flujos para distribuir tareas entre asistentes, integrar consultas y operaciones y mantener una supervisión clara, sin mezclar permisos.
 - 🧠 **Modelos de lenguaje bajo demanda:** integración de Ollama y Qwen3.5 en una máquina virtual Linux de Oracle Cloud, con gestión de sesiones, memoria, CPU y controles de acceso para consultas privadas.
-- 🔐 **Calidad y seguridad:** pruebas aisladas, control de versiones, documentación, permisos de mínimo privilegio y trazabilidad; separación de datos sensibles y entornos de ensayo.
+- 🔐 **Calidad y seguridad:** pruebas aisladas, control de versiones, documentación, permisos basados en el principio de mínimo privilegio y trazabilidad; separación de datos sensibles y entornos de ensayo.
 
 ---
 
@@ -200,13 +200,13 @@ Aplico **IA generativa y agentes inteligentes** al desarrollo de software, la in
   <tr>
     <td width="420" valign="top">
       <h3>🤖 Itadori Operaciones</h3>
-      <p>Agente de IA orientado a supervisar sincronizaciones, auditar datos y detectar incidencias operativas. Infraestructura en máquina virtual Linux de Oracle Cloud, con controles de acceso y trazabilidad.</p>
+      <p>Agente de IA orientado a supervisar sincronizaciones, auditar datos y detectar incidencias operativas. Infraestructura en una máquina virtual Linux de Oracle Cloud, con controles de acceso y trazabilidad.</p>
       <img src="https://skillicons.dev/icons?i=py,ts,linux,docker,postgres&theme=dark" height="36" alt="Python, TypeScript, Linux, Docker, PostgreSQL" />
       <p><sub>Proyecto privado · Desarrollo e integración continua</sub></p>
     </td>
     <td width="420" valign="top">
       <h3>💬 Hermes</h3>
-      <p>Asistente conversacional por WhatsApp, integrado con Ollama y Qwen3.5 bajo demanda en Oracle Cloud. Consultas privadas y gestión de sesiones; integración de reportes y comunicación entre agentes en desarrollo.</p>
+      <p>Asistente conversacional por WhatsApp integrado con Ollama y Qwen3.5, con ejecución bajo demanda en Oracle Cloud. Permite realizar consultas privadas y gestionar sesiones. La integración de reportes y la comunicación entre agentes están en desarrollo.</p>
       <img src="https://skillicons.dev/icons?i=nodejs,js,linux,docker&theme=dark" height="36" alt="Node.js, JavaScript, Linux, Docker" />
       <p><sub>Proyecto privado · Conversación validada e integración en desarrollo</sub></p>
     </td>
@@ -214,20 +214,20 @@ Aplico **IA generativa y agentes inteligentes** al desarrollo de software, la in
   <tr>
     <td width="420" valign="top">
       <h3>🛒 <a href="https://github.com/LuchoD90/ShopCart">ShopCart</a></h3>
-      <p>Tienda online de práctica con catálogo desde una API pública, autenticación, gestión del carrito y validación de datos de pago.</p>
+      <p>Tienda en línea desarrollada como proyecto de práctica, con un catálogo conectado a una API pública, autenticación, gestión del carrito y validación de datos de pago.</p>
       <img src="https://skillicons.dev/icons?i=react,vite,bootstrap,js&theme=dark&perline=4" height="36" alt="React, Vite, Bootstrap, JavaScript" />
     </td>
     <td width="420" valign="top">
       <h3>🐾 PetCare</h3>
-      <p>Sistema full stack para una veterinaria: API con usuarios y roles, turnos y productos, y sitio con formularios validados. Trabajo grupal de Codo a Codo.</p>
+      <p>Sistema full stack para una veterinaria: API para gestionar usuarios, roles, turnos y productos, además de un sitio con formularios validados. Trabajo grupal de Codo a Codo.</p>
       <img src="https://skillicons.dev/icons?i=py,flask,mysql,html,css,js&theme=dark&perline=6" height="36" alt="Python, Flask, MySQL, HTML, CSS, JavaScript" />
       <p><a href="https://github.com/LuchoD90/Crud-Python">Backend</a> · <a href="https://github.com/LuchoD90/PetCare-Veterinaria">Sitio</a></p>
     </td>
   </tr>
   <tr>
     <td width="420" valign="top">
-      <h3>👤 <a href="https://github.com/LuchoD90/Porfolio-React">Portfolio en React</a></h3>
-      <p>Portfolio personal dinámico que consulta experiencia, proyectos y habilidades desde una API REST de prueba.</p>
+      <h3>👤 <a href="https://github.com/LuchoD90/Porfolio-React">Portafolio en React</a></h3>
+      <p>Portafolio personal dinámico que obtiene información sobre experiencia, proyectos y habilidades mediante una API REST de prueba.</p>
       <img src="https://skillicons.dev/icons?i=react,vite,js,css&theme=dark&perline=4" height="36" alt="React, Vite, JavaScript, CSS" />
     </td>
     <td width="420" valign="top">
@@ -254,7 +254,7 @@ Aplico **IA generativa y agentes inteligentes** al desarrollo de software, la in
 
 <img src="https://streak-stats.demolab.com?user=LuchoD90&hide_border=true&background=172F45&ring=38A0FF&fire=38A0FF&currStreakLabel=38A0FF&currStreakNum=BDDFFF&sideNums=BDDFFF&sideLabels=6E93B5&dates=6E93B5&stroke=6E93B5&locale=es" alt="Racha de contribuciones" />
 
-<sub>Las tarjetas se actualizan solas una vez por día.</sub>
+<sub>Las tarjetas se actualizan automáticamente una vez al día.</sub>
 
 </div>
 
@@ -301,7 +301,7 @@ Aplico **IA generativa y agentes inteligentes** al desarrollo de software, la in
     </td>
     <td align="center" width="210" valign="top">
       <img src="https://cdn.simpleicons.org/googleappsscript/4285F4" width="48" height="48" alt="Google Apps Script" /><br /><br />
-      <b>Automatización de procesos</b><br /><sub>Disparadores, APIs, webhooks, auditorías y reportes automáticos</sub>
+      <b>Automatización de procesos</b><br /><sub>Disparadores, API, webhooks, auditorías y reportes automáticos</sub>
     </td>
     <td align="center" width="210" valign="top">
       <img src="https://cdn.simpleicons.org/cloudflareworkers/F38020" width="48" height="48" alt="Cloudflare Workers" /><br /><br />
