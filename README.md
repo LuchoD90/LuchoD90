@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Luis%20Dick&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Automatizaci%C3%B3n%20con%20IA%20%C2%B7%20Datos%20%C2%B7%20Consultor%C3%ADa%20ERP&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Luis Dick" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Luis%20Dick&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Automatizaci%C3%B3n%20con%20IA%20%C2%B7%20Datos%20%C2%B7%20Integraciones%20%C2%B7%20ERP&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Luis Dick" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C9CDB&center=true&vCenter=true&width=650&lines=SQL+y+SAP+HANA;Automatizaci%C3%B3n+con+Google+Apps+Script;Tableros+operativos+y+alertas;Aplicaciones+web+con+React%2C+Node+y+Python" alt="SQL y SAP HANA · Automatización con Google Apps Script · Tableros operativos · Aplicaciones web" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C9CDB&center=true&vCenter=true&width=650&lines=Automatizaci%C3%B3n+e+inteligencia+artificial;SQL+y+SAP+HANA;Tableros+operativos+e+integraciones;Aplicaciones+web+con+React%2C+Node+y+Python" alt="Automatización e IA · SQL y SAP HANA · Tableros e integraciones · Aplicaciones web" />
 
 <br />
 
@@ -20,7 +20,7 @@ Soy un profesional enfocado en **automatización de procesos con inteligencia ar
 
 - 🗄️ Experiencia previa como consultor técnico-funcional de **SAP Business One** en SEIDOR: consultas **SQL**, vistas y procedimientos almacenados sobre **SAP HANA**, análisis técnico y resolución de incidentes.
 - ⚙️ Hoy desarrollo **herramientas internas para automatizar procesos operativos y comerciales**: sincronización de fuentes, controles de integridad, auditorías de datos, tableros de seguimiento, reportes y alertas automáticas.
-- 💻 Armo aplicaciones web con **React, Node.js y Flask**, y servicios livianos con **TypeScript**.
+- 💻 Desarrollo aplicaciones web con **React, Node.js, Flask y .NET** (en proyectos), y servicios livianos con **TypeScript**.
 - 🤖 Integro **agentes de IA** y automatizaciones (Claude, Codex, ChatGPT, Gemini y Copilot) para asistir el desarrollo, coordinar tareas, revisar datos y optimizar procesos, con validación humana.
 - 🌱 Me interesa convertir procesos manuales en sistemas confiables, simples de usar y fáciles de auditar. Abierto a oportunidades en automatización con IA, datos, integraciones y consultoría ERP.
 
@@ -38,6 +38,7 @@ Soy un profesional enfocado en **automatización de procesos con inteligencia ar
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" height="48" alt="HTML" /><br /><sub><b>HTML</b></sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" height="48" alt="CSS" /><br /><sub><b>CSS</b></sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=cs&theme=dark" width="48" height="48" alt="C#" /><br /><sub><b>C#</b></sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/mdi/database.svg?color=%232C9CDB" width="48" height="48" alt="SQL" /><br /><sub><b>SQL</b></sub></td>
   </tr>
 </table>
 
@@ -61,6 +62,13 @@ Soy un profesional enfocado en **automatización de procesos con inteligencia ar
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=flask&theme=dark" width="48" height="48" alt="Flask" /><br /><sub><b>Flask</b></sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" width="48" height="48" alt="Cloudflare" /><br /><sub><b>Cloudflare</b></sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=workers&theme=dark" width="48" height="48" alt="Workers" /><br /><sub><b>Workers</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=dotnet&theme=dark" width="48" height="48" alt=".NET" /><br /><sub><b>.NET</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/render/46E3B7" width="48" height="48" alt="Render" /><br /><sub><b>Render</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="48" height="48" alt="Supabase" /><br /><sub><b>Supabase</b></sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/mdi/database-outline.svg?color=%2346E3B7" width="48" height="48" alt="Neon" /><br /><sub><b>Neon</b></sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/mdi/cloud-outline.svg?color=%23F80000" width="48" height="48" alt="Oracle Cloud" /><br /><sub><b>Oracle Cloud</b></sub></td>
   </tr>
 </table>
 
@@ -97,6 +105,12 @@ Soy un profesional enfocado en **automatización de procesos con inteligencia ar
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" height="48" alt="VS Code" /><br /><sub><b>VS Code</b></sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=postman&theme=dark" width="48" height="48" alt="Postman" /><br /><sub><b>Postman</b></sub></td>
   </tr>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48" height="48" alt="Docker" /><br /><sub><b>Docker</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="48" height="48" alt="Linux / WSL" /><br /><sub><b>Linux / WSL</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="48" height="48" alt="GitHub Actions" /><br /><sub><b>GitHub Actions</b></sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/mdi/cog-transfer-outline.svg?color=%238E52D8" width="48" height="48" alt="Make" /><br /><sub><b>Make</b></sub></td>
+  </tr>
 </table>
 
 
@@ -111,6 +125,7 @@ Soy un profesional enfocado en **automatización de procesos con inteligencia ar
 - **Auditorías automáticas** y avisos por correo cuando algo no cuadra.
 - Servicios en **TypeScript sobre Cloudflare Workers**, con control de acceso por usuario.
 - Validación y limpieza de datos entre distintas fuentes.
+- Integración de servicios y APIs REST, automatización de flujos con Make y despliegues en entornos de prueba con Docker, GitHub Actions y servicios en la nube.
 - Diseño de flujos de automatización con IA para asistir controles, reportes y coordinación operativa, conservando trazabilidad y revisión humana.
 
 ### 🗄️ Consultor técnico-funcional · SAP Business One (experiencia previa)
@@ -145,20 +160,21 @@ Aplico inteligencia artificial al desarrollo y a la automatización de procesos,
 - 🔎 **Auditoría automática de datos:** agentes que revisan las sincronizaciones entre planillas y sistemas, y detectan faltantes, duplicados o errores de carga.
 - 📲 **Avisos inteligentes:** reportes y alertas por WhatsApp, con IA como apoyo para revisar resultados y explicar qué falló.
 - ⚡ **Prototipos rápidos:** diseño y pruebo herramientas internas con validación humana, documentación y controles antes de ponerlas en uso.
-- 🔐 **Con criterio:** trabajo con datos de prueba y sin exponer información sensible.
+- 🧠 **Modelos locales y bajo demanda:** experimentación con Ollama y Qwen, integrando agentes con límites de recursos y controles de acceso.
+- 🔐 **Con criterio:** trabajo con datos de prueba, permisos acotados y trazabilidad, sin exponer información sensible.
 
 ---
 
 ## 🚀 Proyectos destacados
 
-<table>
+<table width="100%">
   <tr>
-    <td width="50%" valign="top">
+    <td width="420" valign="top">
       <h3>🛒 <a href="https://github.com/LuchoD90/ShopCart">ShopCart</a></h3>
       <p>Tienda online con catálogo desde una API pública, inicio de sesión, carrito con cantidades y pago con validación de tarjeta.</p>
       <img src="https://skillicons.dev/icons?i=react,vite,bootstrap,js&theme=dark&perline=4" height="36" alt="React, Vite, Bootstrap, JavaScript" />
     </td>
-    <td width="50%" valign="top">
+    <td width="420" valign="top">
       <h3>🐾 PetCare</h3>
       <p>Sistema full stack para una veterinaria: API con usuarios y roles, turnos y productos, y sitio con formularios validados. Trabajo grupal de Codo a Codo.</p>
       <img src="https://skillicons.dev/icons?i=py,flask,mysql,html,css,js&theme=dark&perline=6" height="36" alt="Python, Flask, MySQL, HTML, CSS, JavaScript" />
@@ -166,12 +182,12 @@ Aplico inteligencia artificial al desarrollo y a la automatización de procesos,
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="420" valign="top">
       <h3>👤 <a href="https://github.com/LuchoD90/Porfolio-React">Porfolio en React</a></h3>
       <p>Porfolio personal que carga perfil, experiencia, proyectos y habilidades desde una API REST de prueba.</p>
       <img src="https://skillicons.dev/icons?i=react,vite,js,css&theme=dark&perline=4" height="36" alt="React, Vite, JavaScript, CSS" />
     </td>
-    <td width="50%" valign="top">
+    <td width="420" valign="top">
       <h3>🐍 <a href="https://github.com/LuchoD90/Trabajo-Integrador-CAC">Python avanzado</a></h3>
       <p>Ejercicios integradores: funciones, recursión y lectura y escritura de JSON.</p>
       <img src="https://skillicons.dev/icons?i=py&theme=dark" height="36" alt="Python" />
@@ -203,26 +219,26 @@ Aplico inteligencia artificial al desarrollo y a la automatización de procesos,
 
 ## 🎓 Formación
 
-<table>
+<table width="100%">
   <tr>
-    <td width="50%" valign="top">
+    <td width="420" valign="top">
       <h4>🐍 Codo a Codo</h4>
       <p>Full stack con Python</p>
       <img src="https://skillicons.dev/icons?i=py,flask,mysql,html,css&theme=dark" height="32" alt="Python, Flask, MySQL, HTML, CSS" />
     </td>
-    <td width="50%" valign="top">
+    <td width="420" valign="top">
       <h4>⚛️ EducaciónIT · Digit@lers</h4>
       <p>Desarrollo frontend con React · 2023</p>
       <img src="https://skillicons.dev/icons?i=react,vite,js,css&theme=dark" height="32" alt="React, Vite, JavaScript, CSS" />
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="420" valign="top">
       <h4>🟢 Digital House · Fundación Formar</h4>
       <p>Desarrollo full stack con Node.js · 2023</p>
       <img src="https://skillicons.dev/icons?i=nodejs,express,js,html&theme=dark" height="32" alt="Node.js, Express, JavaScript, HTML" />
     </td>
-    <td width="50%" valign="top">
+    <td width="420" valign="top">
       <h4>🛒 Alkemy · Ministerio de Trabajo</h4>
       <p>Proyecto integrador de frontend</p>
       <img src="https://skillicons.dev/icons?i=react,vite,bootstrap&theme=dark" height="32" alt="React, Vite, Bootstrap" />
@@ -234,21 +250,21 @@ Aplico inteligencia artificial al desarrollo y a la automatización de procesos,
 
 ## 📚 Ahora estoy aprendiendo
 
-<table>
+<table width="100%">
   <tr>
-    <td align="center" width="25%" valign="top">
+    <td align="center" width="210" valign="top">
       <img src="https://api.iconify.design/mdi/robot-outline.svg?color=%232C9CDB" width="48" height="48" alt="Agentes de IA" /><br /><br />
       <b>Agentes de IA</b><br /><sub>Flujos con Claude y Codex que revisan datos, prueban código y avisan cuando algo falla</sub>
     </td>
-    <td align="center" width="25%" valign="top">
+    <td align="center" width="210" valign="top">
       <img src="https://cdn.simpleicons.org/googleappsscript/4285F4" width="48" height="48" alt="Google Apps Script" /><br /><br />
       <b>Automatización de procesos</b><br /><sub>Apps Script de punta a punta: disparadores, auditorías y reportes automáticos</sub>
     </td>
-    <td align="center" width="25%" valign="top">
+    <td align="center" width="210" valign="top">
       <img src="https://cdn.simpleicons.org/cloudflareworkers/F38020" width="48" height="48" alt="Cloudflare Workers" /><br /><br />
       <b>TypeScript en la nube</b><br /><sub>Servicios en Cloudflare Workers con control de acceso y pruebas</sub>
     </td>
-    <td align="center" width="25%" valign="top">
+    <td align="center" width="210" valign="top">
       <img src="https://cdn.simpleicons.org/postgresql/4169E1" width="48" height="48" alt="PostgreSQL" /><br /><br />
       <b>Modelado de datos</b><br /><sub>Diseño de bases y consultas SQL eficientes y fáciles de mantener</sub>
     </td>
@@ -261,9 +277,9 @@ Aplico inteligencia artificial al desarrollo y a la automatización de procesos,
 
 <div align="center">
 
-<h3>¿Tenés un desafío de automatización, datos o ERP?</h3>
+<h3>¿Tenés un desafío de tecnología, datos o automatización?</h3>
 
-<p>Me interesa colaborar en proyectos de automatización con IA, integraciones, análisis de datos y consultoría ERP. Escribime y lo charlamos.</p>
+<p>Me interesa colaborar en proyectos de automatización con IA, integraciones, datos, desarrollo de software y soluciones empresariales. Escribime y lo charlamos.</p>
 
 <a href="https://www.linkedin.com/in/luis-dick/"><img src="https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" width="281" alt="Conectemos en LinkedIn" /></a>
 &nbsp;
