@@ -16,13 +16,13 @@
 
 ## 👋 Sobre mí
 
-Transformo necesidades de negocio en **soluciones de automatización, sistemas de datos e integraciones**. Combino el desarrollo de software, la inteligencia artificial y la experiencia técnico-funcional en ERP.
+Transformo necesidades de negocio en **soluciones tecnológicas**. Mi especialidad es la automatización de procesos con inteligencia artificial, el análisis de datos y la integración de sistemas. Cuento con experiencia técnico-funcional en ERP.
 
-- 🗄️ Experiencia previa como consultor técnico-funcional de **SAP Business One** en SEIDOR: consultas **SQL**, vistas y procedimientos almacenados sobre **SAP HANA**, análisis técnico y resolución de incidentes.
-- ⚙️ Actualmente, desarrollo **soluciones de automatización para operaciones comerciales** que incluyen la sincronización de fuentes, la conciliación y auditoría de registros, la creación de tableros de seguimiento y el envío de reportes y alertas por **Gmail y WhatsApp**.
-- 💻 Desarrollo aplicaciones y servicios web con **React, Node.js, Flask y TypeScript**; también cuento con experiencia en proyectos con **C# y .NET**.
-- 🤖 Diseño e integro **agentes de IA y modelos de lenguaje**, tanto en la nube como mediante inferencia local en máquinas virtuales, para asistir en el desarrollo, coordinar tareas y revisar datos con controles de seguridad.
-- 🌱 Mi enfoque es convertir procesos manuales en sistemas confiables, fáciles de mantener y de auditar. Me interesa colaborar en proyectos que combinen tecnología, datos y mejora de procesos empresariales.
+- 🗄️ Trabajé como consultor técnico-funcional de **SAP Business One** en SEIDOR. Mi experiencia abarca consultas **SQL**, vistas, procedimientos almacenados en **SAP HANA**, además de análisis técnico y resolución de incidencias.
+- ⚙️ Actualmente desarrollo **automatizaciones para operaciones comerciales**. Sincronizo fuentes, concilio registros, creo tableros de seguimiento y programo reportes. Automatizo las alertas mediante **Gmail** y **WhatsApp**.
+- 💻 Desarrollo aplicaciones web con **React, Node.js, Flask y TypeScript**. También participé en proyectos con **C# sobre .NET**.
+- 🤖 Integro **agentes de IA** con modelos de lenguaje en la nube o en máquinas virtuales. Los utilizo como apoyo para desarrollar software, coordinar tareas y revisar datos de forma segura.
+- 🌱 Busco reducir tareas manuales mediante sistemas confiables, fáciles de mantener, con trazabilidad de cada operación. Me interesa aplicar la tecnología a la mejora de procesos empresariales.
 
 ---
 
@@ -142,27 +142,27 @@ Transformo necesidades de negocio en **soluciones de automatización, sistemas d
 
 ### ⚙️ Automatización de procesos y operaciones · Actualidad
 
-- Aplicaciones web internas con **Google Apps Script** para centralizar y consultar planillas operativas.
-- Tableros para **monitorear sincronizaciones de datos** y detectar fallas a tiempo.
-- **Auditorías automáticas y conciliación de registros**, con alertas ante diferencias o fallas y reportes programados por **Gmail y WhatsApp**, incluidos archivos adjuntos.
-- Servicios en **TypeScript sobre Cloudflare Workers** con Hono, control de acceso por usuario y pruebas automatizadas con Vitest.
-- Validación y limpieza de datos entre distintas fuentes: detección de duplicados, faltantes e inconsistencias, preservación de registros y seguimiento de incidencias.
-- Integración de servicios mediante **API REST y webhooks**, automatización de flujos con **Make**, procesamiento de datos en Excel y Google Sheets y despliegues en entornos de prueba con Docker, GitHub Actions y servicios en la nube.
-- Diseño de agentes y flujos con IA para facilitar los controles, los reportes y la coordinación operativa, aplicando permisos acotados, trazabilidad, validación previa y supervisión humana.
+- Desarrollo de aplicaciones web internas con **Google Apps Script** para centralizar la consulta de planillas operativas.
+- Tableros de **monitoreo de sincronizaciones** para detectar fallas a tiempo.
+- **Auditorías automáticas** para conciliar registros, identificar diferencias o detectar fallas. Reportes programados con archivos adjuntos por correo electrónico, además de notificaciones por WhatsApp.
+- Servicios en **TypeScript sobre Cloudflare Workers** con Hono. Incorporo controles de acceso por usuario, además de pruebas automatizadas con Vitest.
+- Validación de datos entre distintas fuentes: detección de duplicados, faltantes e inconsistencias. Preservación de registros durante el seguimiento de incidencias.
+- Integración de servicios mediante **API REST, webhooks y Make**. Procesamiento de datos en Excel o Google Sheets. Despliegues en entornos de prueba con Docker, GitHub Actions y plataformas en la nube.
+- Diseño de flujos con IA para facilitar el control de datos, la generación de reportes y la coordinación operativa. Aplico permisos acotados, validaciones previas, trazabilidad y supervisión humana.
 
 ### 🗄️ Consultor técnico-funcional · SAP Business One (experiencia previa)
 
-- Relevamiento de requerimientos, parametrización, pruebas funcionales, acompañamiento a usuarios y soporte técnico-funcional.
-- Consultas, vistas y procedimientos en **SQLScript sobre SAP HANA** y reportes en **Crystal Reports**.
-- Automatización con **B1UP** y Transaction Notification; campos, tablas y objetos de usuario (UDF, UDT, UDO).
-- Migraciones y cargas masivas con **DTW** e integraciones REST con **Service Layer** y Postman.
+- Relevamiento de requerimientos, parametrización del sistema, pruebas funcionales y acompañamiento a usuarios.
+- Consultas, vistas y procedimientos en **SQLScript sobre SAP HANA**. Desarrollo de reportes con **Crystal Reports**.
+- Automatización mediante **B1UP** y Transaction Notification. Configuración de campos, tablas y objetos de usuario (UDF, UDT, UDO).
+- Migración de datos mediante cargas masivas con **DTW**. Integraciones REST con **Service Layer**, pruebas con Postman.
 - Resolución de incidencias funcionales y técnico-funcionales.
 
 ---
 
 ## 🤖 Inteligencia artificial aplicada
 
-Aplico **IA generativa y agentes inteligentes** al desarrollo de software, la integración de sistemas y la automatización operativa. Combino modelos en la nube y ejecución bajo demanda en máquinas virtuales, con especial atención a la precisión, la seguridad y la calidad de los datos.
+Aplico **IA generativa** al desarrollo de software y la automatización operativa. Integro agentes inteligentes con sistemas existentes, utilizando modelos en la nube o ejecución bajo demanda en máquinas virtuales. Priorizo la precisión de las respuestas, la seguridad de cada operación y la calidad de los datos.
 
 <table width="100%">
   <tr>
@@ -185,12 +185,12 @@ Aplico **IA generativa y agentes inteligentes** al desarrollo de software, la in
 
 **Aplicaciones y líneas de trabajo:**
 
-- 🧑‍💻 **Desarrollo asistido por IA:** diseño, implementación, revisión y pruebas de aplicaciones web, servicios, API y scripts con Claude, Codex, ChatGPT, Gemini y GitHub Copilot.
-- 🔎 **Auditoría y monitoreo de datos:** controles de sincronización, detección de faltantes y duplicados, conciliación entre sistemas y seguimiento de incidencias con evidencias verificables.
-- 📲 **Automatización de comunicaciones:** generación y envío programado de reportes, archivos Excel y alertas por Gmail y WhatsApp, con validación de resultados y prevención de envíos duplicados.
-- ⚡ **Orquestación de agentes:** desarrollo de flujos para distribuir tareas entre asistentes, integrar consultas y operaciones y mantener una supervisión clara, sin mezclar permisos.
-- 🧠 **Modelos de lenguaje bajo demanda:** integración de Ollama y Qwen3.5 en una máquina virtual Linux de Oracle Cloud, con gestión de sesiones, memoria, CPU y controles de acceso para consultas privadas.
-- 🔐 **Calidad y seguridad:** pruebas aisladas, control de versiones, documentación, permisos basados en el principio de mínimo privilegio y trazabilidad; separación de datos sensibles y entornos de ensayo.
+- 🧑‍💻 **Desarrollo asistido por IA:** diseño, implementación, revisión y pruebas de aplicaciones web, servicios, API o scripts. Herramientas: Claude, Codex, ChatGPT, Gemini y GitHub Copilot.
+- 🔎 **Auditoría de datos:** controles de sincronización, detección de faltantes o duplicados, conciliación entre sistemas. Seguimiento de incidencias con evidencias verificables.
+- 📲 **Automatización de comunicaciones:** reportes programados por correo electrónico con archivos Excel, además de alertas por WhatsApp. Validación de resultados para prevenir envíos duplicados.
+- ⚡ **Orquestación de agentes:** distribución de tareas entre asistentes, integración de consultas con procesos operativos. El diseño contempla un alcance definido para cada agente, permisos independientes y supervisión.
+- 🧠 **Modelos de lenguaje bajo demanda:** integración de Qwen3.5 mediante Ollama en una máquina virtual Linux de Oracle Cloud. Gestión de sesiones, memoria y CPU; acceso restringido a consultas privadas.
+- 🔐 **Calidad y seguridad:** pruebas aisladas, control de versiones, documentación y trazabilidad. Aplico el principio de mínimo privilegio, con separación de datos sensibles respecto de los entornos de ensayo.
 
 ---
 
@@ -200,13 +200,13 @@ Aplico **IA generativa y agentes inteligentes** al desarrollo de software, la in
   <tr>
     <td width="420" valign="top">
       <h3>🤖 Itadori Operaciones</h3>
-      <p>Agente de IA orientado a supervisar sincronizaciones, auditar datos y detectar incidencias operativas. Infraestructura en una máquina virtual Linux de Oracle Cloud, con controles de acceso y trazabilidad.</p>
+      <p>Agente de IA orientado al monitoreo de sincronizaciones, la auditoría de datos y la detección de incidencias operativas. Funciona en una máquina virtual Linux de Oracle Cloud, con controles de acceso y trazabilidad.</p>
       <img src="https://skillicons.dev/icons?i=py,ts,linux,docker,postgres&theme=dark" height="36" alt="Python, TypeScript, Linux, Docker, PostgreSQL" />
       <p><sub>Proyecto privado · Desarrollo e integración continua</sub></p>
     </td>
     <td width="420" valign="top">
       <h3>💬 Hermes</h3>
-      <p>Asistente conversacional por WhatsApp integrado con Ollama y Qwen3.5, con ejecución bajo demanda en Oracle Cloud. Permite realizar consultas privadas y gestionar sesiones. La integración de reportes y la comunicación entre agentes están en desarrollo.</p>
+      <p>Asistente conversacional por WhatsApp, con Qwen3.5 ejecutado mediante Ollama bajo demanda en Oracle Cloud. Admite consultas privadas con gestión de sesiones. La integración de reportes, junto con la comunicación entre agentes, se encuentra en desarrollo.</p>
       <img src="https://skillicons.dev/icons?i=nodejs,js,linux,docker&theme=dark" height="36" alt="Node.js, JavaScript, Linux, Docker" />
       <p><sub>Proyecto privado · Conversación validada e integración en desarrollo</sub></p>
     </td>
@@ -214,7 +214,7 @@ Aplico **IA generativa y agentes inteligentes** al desarrollo de software, la in
   <tr>
     <td width="420" valign="top">
       <h3>🛒 <a href="https://github.com/LuchoD90/ShopCart">ShopCart</a></h3>
-      <p>Tienda en línea desarrollada como proyecto de práctica, con un catálogo conectado a una API pública, autenticación, gestión del carrito y validación de datos de pago.</p>
+      <p>Tienda en línea de práctica. Incluye un catálogo conectado a una API pública, autenticación, gestión del carrito y validación de datos de pago.</p>
       <img src="https://skillicons.dev/icons?i=react,vite,bootstrap,js&theme=dark&perline=4" height="36" alt="React, Vite, Bootstrap, JavaScript" />
     </td>
     <td width="420" valign="top">
@@ -232,7 +232,7 @@ Aplico **IA generativa y agentes inteligentes** al desarrollo de software, la in
     </td>
     <td width="420" valign="top">
       <h3>🐍 <a href="https://github.com/LuchoD90/Trabajo-Integrador-CAC">Python avanzado</a></h3>
-      <p>Ejercicios integradores: funciones, recursión y lectura y escritura de JSON.</p>
+      <p>Ejercicios integradores sobre funciones, recursión y procesamiento de archivos JSON.</p>
       <img src="https://skillicons.dev/icons?i=py&theme=dark" height="36" alt="Python" />
     </td>
   </tr>
@@ -322,7 +322,7 @@ Aplico **IA generativa y agentes inteligentes** al desarrollo de software, la in
 
 <h3>¿Tenés un desafío de tecnología, datos o automatización?</h3>
 
-<p>Me interesa colaborar en proyectos de automatización con IA, integraciones, datos, desarrollo de software y soluciones empresariales. Escribime y lo charlamos.</p>
+<p>Me interesa colaborar en proyectos que apliquen la IA, los datos y el desarrollo de software a desafíos empresariales. Si tenés una propuesta, conversemos.</p>
 
 <a href="https://www.linkedin.com/in/luis-dick/"><img src="https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" width="281" alt="Conectemos en LinkedIn" /></a>
 &nbsp;
