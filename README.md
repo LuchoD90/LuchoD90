@@ -28,26 +28,26 @@ Transformo necesidades de negocio en **soluciones de automatización, sistemas d
 
 ## 🛠️ Tecnologías
 
-### 💬 Lenguajes
+### 💬 Lenguajes y formatos
 
-<table width="100%">
+<table>
   <tr>
-    <td align="center" width="168"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" height="48" alt="JavaScript" /><br /><sub><b>JavaScript</b></sub></td>
-    <td align="center" width="168"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" height="48" alt="TypeScript" /><br /><sub><b>TypeScript</b></sub></td>
-    <td align="center" width="168"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="48" height="48" alt="Python" /><br /><sub><b>Python</b></sub></td>
-    <td align="center" width="168"><img src="https://skillicons.dev/icons?i=cs&theme=dark" width="48" height="48" alt="C#" /><br /><sub><b>C#</b></sub></td>
-    <td align="center" width="168"><img src="https://api.iconify.design/mdi/database.svg?color=%232C9CDB" width="48" height="48" alt="SQL" /><br /><sub><b>SQL</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" height="48" alt="JavaScript" /><br /><sub><b>JavaScript</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" height="48" alt="TypeScript" /><br /><sub><b>TypeScript</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="48" height="48" alt="Python" /><br /><sub><b>Python</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=cs&theme=dark" width="48" height="48" alt="C#" /><br /><sub><b>C#</b></sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/mdi/database.svg?color=%232C9CDB" width="48" height="48" alt="SQL" /><br /><sub><b>SQL</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" height="48" alt="HTML" /><br /><sub><b>HTML</b></sub></td>
   </tr>
   <tr>
-    <td align="center" width="168"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" height="48" alt="HTML" /><br /><sub><b>HTML</b></sub></td>
-    <td align="center" width="168"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" height="48" alt="CSS" /><br /><sub><b>CSS</b></sub></td>
-    <td align="center" width="168"><img src="https://cdn.simpleicons.org/sap/0FAAFF" width="48" height="48" alt="SQLScript" /><br /><sub><b>SQLScript</b></sub></td>
-    <td align="center" width="168"><img src="https://skillicons.dev/icons?i=bash&theme=dark" width="48" height="48" alt="Bash" /><br /><sub><b>Bash</b></sub></td>
-    <td align="center" width="168"><img src="https://api.iconify.design/mdi/powershell.svg?color=%235391FE" width="48" height="48" alt="PowerShell" /><br /><sub><b>PowerShell</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" height="48" alt="CSS" /><br /><sub><b>CSS</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/sap/0FAAFF" width="48" height="48" alt="SQLScript" /><br /><sub><b>SQLScript</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=bash&theme=dark" width="48" height="48" alt="Bash" /><br /><sub><b>Bash</b></sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/mdi/powershell.svg?color=%235391FE" width="48" height="48" alt="PowerShell" /><br /><sub><b>PowerShell</b></sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/mdi/code-json.svg?color=%23F7DF1E" width="48" height="48" alt="JSON" /><br /><sub><b>JSON</b></sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/mdi/file-code-outline.svg?color=%23CB171E" width="48" height="48" alt="YAML" /><br /><sub><b>YAML</b></sub></td>
   </tr>
 </table>
-
-<sub>SQLScript para SAP HANA · Bash y PowerShell para scripting y administración · JSON y YAML para configuración e integración.</sub>
 
 ### 🎨 Frontend
 
@@ -69,17 +69,17 @@ Transformo necesidades de negocio en **soluciones de automatización, sistemas d
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=flask&theme=dark" width="48" height="48" alt="Flask" /><br /><sub><b>Flask</b></sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" width="48" height="48" alt="Cloudflare" /><br /><sub><b>Cloudflare</b></sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=workers&theme=dark" width="48" height="48" alt="Workers" /><br /><sub><b>Workers</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=dotnet&theme=dark" width="48" height="48" alt=".NET" /><br /><sub><b>.NET</b></sub></td>
   </tr>
   <tr>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=dotnet&theme=dark" width="48" height="48" alt=".NET" /><br /><sub><b>.NET</b></sub></td>
     <td align="center" width="96"><img src="https://cdn.simpleicons.org/render/46E3B7" width="48" height="48" alt="Render" /><br /><sub><b>Render</b></sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="48" height="48" alt="Supabase" /><br /><sub><b>Supabase</b></sub></td>
     <td align="center" width="96"><img src="https://api.iconify.design/mdi/database-outline.svg?color=%2346E3B7" width="48" height="48" alt="Neon" /><br /><sub><b>Neon</b></sub></td>
     <td align="center" width="96"><img src="https://api.iconify.design/mdi/cloud-outline.svg?color=%23F80000" width="48" height="48" alt="Oracle Cloud" /><br /><sub><b>Oracle Cloud</b></sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/hono.svg?color=%23E36002" width="48" height="48" alt="Hono" /><br /><sub><b>Hono</b></sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/mdi/console.svg?color=%23F38020" width="48" height="48" alt="Wrangler" /><br /><sub><b>Wrangler</b></sub></td>
   </tr>
 </table>
-
-<sub>Hono · Wrangler · APIs REST · despliegues en máquinas virtuales Linux · servicios cloud.</sub>
 
 ### 🗄️ Bases de datos
 
@@ -122,16 +122,18 @@ Transformo necesidades de negocio en **soluciones de automatización, sistemas d
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" height="48" alt="GitHub" /><br /><sub><b>GitHub</b></sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" height="48" alt="VS Code" /><br /><sub><b>VS Code</b></sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=postman&theme=dark" width="48" height="48" alt="Postman" /><br /><sub><b>Postman</b></sub></td>
-  </tr>
-  <tr>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48" height="48" alt="Docker" /><br /><sub><b>Docker</b></sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="48" height="48" alt="Linux / WSL" /><br /><sub><b>Linux / WSL</b></sub></td>
+  </tr>
+  <tr>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="48" height="48" alt="GitHub Actions" /><br /><sub><b>GitHub Actions</b></sub></td>
     <td align="center" width="96"><img src="https://api.iconify.design/mdi/cog-transfer-outline.svg?color=%238E52D8" width="48" height="48" alt="Make" /><br /><sub><b>Make</b></sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/vitest.svg?color=%236E9F18" width="48" height="48" alt="Vitest" /><br /><sub><b>Vitest</b></sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/mdi/console.svg?color=%232C9CDB" width="48" height="48" alt="SSH" /><br /><sub><b>SSH</b></sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/mdi/folder-network-outline.svg?color=%232C9CDB" width="48" height="48" alt="SFTP" /><br /><sub><b>SFTP</b></sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/filezilla.svg?color=%23BF0000" width="48" height="48" alt="FileZilla" /><br /><sub><b>FileZilla</b></sub></td>
   </tr>
 </table>
-
-<sub>Vitest · pruebas automatizadas y de regresión · SSH/SFTP · control de versiones y despliegues.</sub>
 
 
 ---
