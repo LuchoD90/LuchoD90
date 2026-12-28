@@ -16,13 +16,13 @@
 
 ## 👋 Sobre mí
 
-Soy un profesional enfocado en **automatización de procesos con inteligencia artificial, datos e integraciones**, con experiencia previa como **consultor técnico-funcional ERP en SAP Business One**.
+Transformo necesidades de negocio en **soluciones de automatización, sistemas de datos e integraciones**, combinando desarrollo de software, inteligencia artificial y experiencia técnico-funcional en ERP.
 
 - 🗄️ Experiencia previa como consultor técnico-funcional de **SAP Business One** en SEIDOR: consultas **SQL**, vistas y procedimientos almacenados sobre **SAP HANA**, análisis técnico y resolución de incidentes.
-- ⚙️ Hoy desarrollo **herramientas internas para automatizar procesos operativos y comerciales**: sincronización de fuentes, controles de integridad, auditorías de datos, tableros de seguimiento, reportes y alertas automáticas.
-- 💻 Desarrollo aplicaciones web con **React, Node.js, Flask y .NET** (en proyectos), y servicios livianos con **TypeScript**.
-- 🤖 Integro **agentes de IA** y automatizaciones (Claude, Codex, ChatGPT, Gemini y Copilot) para asistir el desarrollo, coordinar tareas, revisar datos y optimizar procesos, con validación humana.
-- 🌱 Me interesa convertir procesos manuales en sistemas confiables, simples de usar y fáciles de auditar. Abierto a oportunidades en automatización con IA, datos, integraciones y consultoría ERP.
+- ⚙️ Actualmente desarrollo **automatizaciones para operaciones comerciales**: sincronización de fuentes, conciliación y auditoría de registros, tableros de seguimiento, reportes programados y alertas por **Gmail y WhatsApp**.
+- 💻 Desarrollo aplicaciones y servicios web con **React, Node.js, Flask y TypeScript**; también cuento con experiencia en proyectos con **C# y .NET**.
+- 🤖 Diseño e integro **agentes de IA y modelos de lenguaje**, tanto mediante servicios cloud como con inferencia local en máquinas virtuales, para asistir el desarrollo, coordinar tareas y revisar datos con controles de seguridad.
+- 🌱 Mi enfoque es convertir procesos manuales en sistemas confiables, fáciles de mantener y auditar. Me interesa colaborar en proyectos que combinen tecnología, datos y mejora de procesos empresariales.
 
 ---
 
@@ -30,17 +30,24 @@ Soy un profesional enfocado en **automatización de procesos con inteligencia ar
 
 ### 💬 Lenguajes
 
-<table>
+<table width="100%">
   <tr>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" height="48" alt="JavaScript" /><br /><sub><b>JavaScript</b></sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" height="48" alt="TypeScript" /><br /><sub><b>TypeScript</b></sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="48" height="48" alt="Python" /><br /><sub><b>Python</b></sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" height="48" alt="HTML" /><br /><sub><b>HTML</b></sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" height="48" alt="CSS" /><br /><sub><b>CSS</b></sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=cs&theme=dark" width="48" height="48" alt="C#" /><br /><sub><b>C#</b></sub></td>
-    <td align="center" width="96"><img src="https://api.iconify.design/mdi/database.svg?color=%232C9CDB" width="48" height="48" alt="SQL" /><br /><sub><b>SQL</b></sub></td>
+    <td align="center" width="168"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" height="48" alt="JavaScript" /><br /><sub><b>JavaScript</b></sub></td>
+    <td align="center" width="168"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" height="48" alt="TypeScript" /><br /><sub><b>TypeScript</b></sub></td>
+    <td align="center" width="168"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="48" height="48" alt="Python" /><br /><sub><b>Python</b></sub></td>
+    <td align="center" width="168"><img src="https://skillicons.dev/icons?i=cs&theme=dark" width="48" height="48" alt="C#" /><br /><sub><b>C#</b></sub></td>
+    <td align="center" width="168"><img src="https://api.iconify.design/mdi/database.svg?color=%232C9CDB" width="48" height="48" alt="SQL" /><br /><sub><b>SQL</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="168"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" height="48" alt="HTML" /><br /><sub><b>HTML</b></sub></td>
+    <td align="center" width="168"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" height="48" alt="CSS" /><br /><sub><b>CSS</b></sub></td>
+    <td align="center" width="168"><img src="https://cdn.simpleicons.org/sap/0FAAFF" width="48" height="48" alt="SQLScript" /><br /><sub><b>SQLScript</b></sub></td>
+    <td align="center" width="168"><img src="https://skillicons.dev/icons?i=bash&theme=dark" width="48" height="48" alt="Bash" /><br /><sub><b>Bash</b></sub></td>
+    <td align="center" width="168"><img src="https://api.iconify.design/mdi/powershell.svg?color=%235391FE" width="48" height="48" alt="PowerShell" /><br /><sub><b>PowerShell</b></sub></td>
   </tr>
 </table>
+
+<sub>SQLScript para SAP HANA · Bash y PowerShell para scripting y administración · JSON y YAML para configuración e integración.</sub>
 
 ### 🎨 Frontend
 
@@ -72,6 +79,8 @@ Soy un profesional enfocado en **automatización de procesos con inteligencia ar
   </tr>
 </table>
 
+<sub>Hono · Wrangler · APIs REST · despliegues en máquinas virtuales Linux · servicios cloud.</sub>
+
 ### 🗄️ Bases de datos
 
 <table>
@@ -94,6 +103,15 @@ Soy un profesional enfocado en **automatización de procesos con inteligencia ar
     <td align="center" width="96"><img src="https://cdn.simpleicons.org/googleappsscript/4285F4" width="48" height="48" alt="Apps Script" /><br /><sub><b>Apps Script</b></sub></td>
     <td align="center" width="96"><img src="https://cdn.simpleicons.org/googlesheets/34A853" width="48" height="48" alt="Google Sheets" /><br /><sub><b>Google Sheets</b></sub></td>
   </tr>
+  <tr>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/googledrive/4285F4" width="48" height="48" alt="Google Drive" /><br /><sub><b>Google Drive</b></sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/mdi/microsoft-excel.svg?color=%23217346" width="48" height="48" alt="Excel" /><br /><sub><b>Excel</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="48" height="48" alt="Gmail" /><br /><sub><b>Gmail</b></sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/mdi/whatsapp.svg?color=%2325D366" width="48" height="48" alt="WhatsApp" /><br /><sub><b>WhatsApp</b></sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/mdi/cog-transfer-outline.svg?color=%238E52D8" width="48" height="48" alt="Make" /><br /><sub><b>Make</b></sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/mdi/api.svg?color=%232C9CDB" width="48" height="48" alt="APIs REST" /><br /><sub><b>APIs REST</b></sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/mdi/webhook.svg?color=%232C9CDB" width="48" height="48" alt="Webhooks" /><br /><sub><b>Webhooks</b></sub></td>
+  </tr>
 </table>
 
 ### 🧰 Herramientas
@@ -113,6 +131,8 @@ Soy un profesional enfocado en **automatización de procesos con inteligencia ar
   </tr>
 </table>
 
+<sub>Vitest · pruebas automatizadas y de regresión · SSH/SFTP · control de versiones y despliegues.</sub>
+
 
 ---
 
@@ -122,15 +142,15 @@ Soy un profesional enfocado en **automatización de procesos con inteligencia ar
 
 - Aplicaciones web internas con **Google Apps Script** para centralizar y consultar planillas operativas.
 - Tableros para **monitorear sincronizaciones de datos** y detectar fallas a tiempo.
-- **Auditorías automáticas** y avisos por correo cuando algo no cuadra.
-- Servicios en **TypeScript sobre Cloudflare Workers**, con control de acceso por usuario.
-- Validación y limpieza de datos entre distintas fuentes.
-- Integración de servicios y APIs REST, automatización de flujos con Make y despliegues en entornos de prueba con Docker, GitHub Actions y servicios en la nube.
-- Diseño de flujos de automatización con IA para asistir controles, reportes y coordinación operativa, conservando trazabilidad y revisión humana.
+- **Auditorías automáticas, conciliación de registros y alertas** por diferencias o fallas, con avisos y reportes programados por **Gmail y WhatsApp** (incluidos archivos adjuntos).
+- Servicios en **TypeScript sobre Cloudflare Workers** con Hono, control de acceso por usuario y pruebas automatizadas con Vitest.
+- Validación y limpieza de datos entre distintas fuentes: detección de duplicados, faltantes e inconsistencias, preservación de registros y seguimiento de incidencias.
+- Integración de servicios mediante **APIs REST y webhooks**, automatización de flujos con **Make**, procesamiento de Excel y Google Sheets, y despliegues en entornos de prueba con Docker, GitHub Actions y servicios en la nube.
+- Diseño de agentes y flujos con IA para asistir controles, reportes y coordinación operativa, aplicando permisos acotados, trazabilidad, validación previa y supervisión humana.
 
 ### 🗄️ Consultor técnico-funcional · SAP Business One (experiencia previa)
 
-- Implementaciones de punta a punta: relevamiento con usuarios clave, parametrización, pruebas, capacitación y soporte posterior.
+- Relevamiento de requerimientos, parametrización, pruebas funcionales, acompañamiento a usuarios y soporte técnico-funcional.
 - Consultas, vistas y procedimientos en **SQLScript sobre SAP HANA**, y reportes en **Crystal Reports**.
 - Automatización con **B1UP** y Transaction Notification; campos, tablas y objetos de usuario (UDF, UDT, UDO).
 - Migraciones y cargas masivas con **DTW**, e integraciones REST con **Service Layer** y Postman.
@@ -140,28 +160,35 @@ Soy un profesional enfocado en **automatización de procesos con inteligencia ar
 
 ## 🤖 Inteligencia artificial aplicada
 
-Aplico inteligencia artificial al desarrollo y a la automatización de procesos, con especial foco en datos, tareas operativas y calidad de la información.
+Aplico **IA generativa y agentes inteligentes** al desarrollo de software, la integración de sistemas y la automatización operativa. Combino modelos en la nube y ejecución bajo demanda en máquinas virtuales, con atención a la precisión, seguridad y calidad de los datos.
 
-<table>
+<table width="100%">
   <tr>
-    <td align="center" width="110"><img src="https://api.iconify.design/logos/claude-icon.svg" width="48" height="48" alt="Claude" /><br /><sub><b>Claude</b></sub></td>
-    <td align="center" width="110"><img src="https://api.iconify.design/simple-icons/openai.svg?color=%2310A37F" width="48" height="48" alt="ChatGPT" /><br /><sub><b>ChatGPT</b></sub></td>
-    <td align="center" width="110"><img src="https://api.iconify.design/simple-icons/openai.svg?color=%2310A37F" width="48" height="48" alt="Codex" /><br /><sub><b>Codex</b></sub></td>
-    <td align="center" width="110"><img src="https://api.iconify.design/logos/google-gemini.svg" width="48" height="48" alt="Gemini" /><br /><sub><b>Gemini</b></sub></td>
-    <td align="center" width="110"><img src="https://api.iconify.design/simple-icons/githubcopilot.svg?color=%236E40C9" width="48" height="48" alt="GitHub Copilot" /><br /><sub><b>GitHub Copilot</b></sub></td>
-    <td align="center" width="110"><img src="https://api.iconify.design/mdi/robot-outline.svg?color=%232C9CDB" width="48" height="48" alt="Agentes de IA" /><br /><sub><b>Agentes de IA</b></sub></td>
-    <td align="center" width="110"><img src="https://api.iconify.design/mdi/whatsapp.svg?color=%2325D366" width="48" height="48" alt="Alertas por WhatsApp" /><br /><sub><b>Alertas por WhatsApp</b></sub></td>
+    <td align="center" width="140"><img src="https://api.iconify.design/logos/claude-icon.svg" width="48" height="48" alt="Claude" /><br /><sub><b>Claude</b></sub></td>
+    <td align="center" width="140"><img src="https://api.iconify.design/simple-icons/openai.svg?color=%2310A37F" width="48" height="48" alt="ChatGPT" /><br /><sub><b>ChatGPT</b></sub></td>
+    <td align="center" width="140"><img src="https://api.iconify.design/simple-icons/openai.svg?color=%2310A37F" width="48" height="48" alt="Codex" /><br /><sub><b>Codex</b></sub></td>
+    <td align="center" width="140"><img src="https://api.iconify.design/logos/google-gemini.svg" width="48" height="48" alt="Gemini" /><br /><sub><b>Gemini</b></sub></td>
+    <td align="center" width="140"><img src="https://api.iconify.design/simple-icons/githubcopilot.svg?color=%236E40C9" width="48" height="48" alt="GitHub Copilot" /><br /><sub><b>GitHub Copilot</b></sub></td>
+    <td align="center" width="140"><img src="https://api.iconify.design/mdi/robot-outline.svg?color=%232C9CDB" width="48" height="48" alt="Agentes de IA" /><br /><sub><b>Agentes de IA</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="140"><img src="https://api.iconify.design/mdi/clipboard-check-outline.svg?color=%232C9CDB" width="48" height="48" alt="Itadori" /><br /><sub><b>Itadori</b></sub></td>
+    <td align="center" width="140"><img src="https://api.iconify.design/mdi/message-processing-outline.svg?color=%2325D366" width="48" height="48" alt="Hermes" /><br /><sub><b>Hermes</b></sub></td>
+    <td align="center" width="140"><img src="https://api.iconify.design/mdi/server.svg?color=%23BDDFFF" width="48" height="48" alt="Ollama" /><br /><sub><b>Ollama</b></sub></td>
+    <td align="center" width="140"><img src="https://api.iconify.design/mdi/brain.svg?color=%238E52D8" width="48" height="48" alt="Qwen" /><br /><sub><b>Qwen</b></sub></td>
+    <td align="center" width="140"><img src="https://api.iconify.design/mdi/whatsapp.svg?color=%2325D366" width="48" height="48" alt="Alertas por WhatsApp" /><br /><sub><b>Alertas por WhatsApp</b></sub></td>
+    <td align="center" width="140"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="48" height="48" alt="Alertas por Gmail" /><br /><sub><b>Alertas por Gmail</b></sub></td>
   </tr>
 </table>
 
-**Qué estoy haciendo con IA:**
+**Aplicaciones y líneas de trabajo:**
 
-- 🧑‍💻 **Desarrollo asistido:** trabajo con agentes de Claude y Codex, y con ChatGPT, Gemini y GitHub Copilot, para escribir, revisar y probar código de aplicaciones web en Apps Script y servicios en Cloudflare Workers.
-- 🔎 **Auditoría automática de datos:** agentes que revisan las sincronizaciones entre planillas y sistemas, y detectan faltantes, duplicados o errores de carga.
-- 📲 **Avisos inteligentes:** reportes y alertas por WhatsApp, con IA como apoyo para revisar resultados y explicar qué falló.
-- ⚡ **Prototipos rápidos:** diseño y pruebo herramientas internas con validación humana, documentación y controles antes de ponerlas en uso.
-- 🧠 **Modelos locales y bajo demanda:** experimentación con Ollama y Qwen, integrando agentes con límites de recursos y controles de acceso.
-- 🔐 **Con criterio:** trabajo con datos de prueba, permisos acotados y trazabilidad, sin exponer información sensible.
+- 🧑‍💻 **Desarrollo asistido por IA:** diseño, implementación, revisión y pruebas de aplicaciones web, servicios, APIs y scripts utilizando Claude, Codex, ChatGPT, Gemini y GitHub Copilot.
+- 🔎 **Auditoría y monitoreo de datos:** controles de sincronización, detección de faltantes y duplicados, conciliación entre sistemas y seguimiento de incidencias con evidencia verificable.
+- 📲 **Automatización de comunicaciones:** generación y envío programado de reportes, archivos Excel y alertas por Gmail y WhatsApp, con validación de resultados y prevención de envíos duplicados.
+- ⚡ **Orquestación de agentes:** desarrollo de flujos para distribuir tareas entre asistentes, integrar consultas y operaciones y mantener una supervisión clara, sin mezclar permisos.
+- 🧠 **Modelos de lenguaje bajo demanda:** integración de Ollama y Qwen3.5 en una máquina virtual Linux de Oracle Cloud, con gestión de sesiones, memoria, CPU y controles de acceso para consultas privadas.
+- 🔐 **Calidad y seguridad:** pruebas aisladas, control de versiones, documentación, permisos de mínimo privilegio y trazabilidad; separación de datos sensibles y entornos de ensayo.
 
 ---
 
@@ -170,8 +197,22 @@ Aplico inteligencia artificial al desarrollo y a la automatización de procesos,
 <table width="100%">
   <tr>
     <td width="420" valign="top">
+      <h3>🤖 Itadori Operaciones</h3>
+      <p>Agente de IA orientado a supervisar sincronizaciones, auditar datos y detectar incidencias operativas. Infraestructura en máquina virtual Linux de Oracle Cloud, con controles de acceso y trazabilidad.</p>
+      <img src="https://skillicons.dev/icons?i=py,ts,linux,docker,postgres&theme=dark" height="36" alt="Python, TypeScript, Linux, Docker, PostgreSQL" />
+      <p><sub>Proyecto privado · Desarrollo e integración continua</sub></p>
+    </td>
+    <td width="420" valign="top">
+      <h3>💬 Hermes</h3>
+      <p>Asistente conversacional por WhatsApp, integrado con Ollama y Qwen3.5 bajo demanda en Oracle Cloud. Consultas privadas y gestión de sesiones; integración de reportes y comunicación entre agentes en desarrollo.</p>
+      <img src="https://skillicons.dev/icons?i=nodejs,js,linux,docker&theme=dark" height="36" alt="Node.js, JavaScript, Linux, Docker" />
+      <p><sub>Proyecto privado · Conversación validada e integración en desarrollo</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="420" valign="top">
       <h3>🛒 <a href="https://github.com/LuchoD90/ShopCart">ShopCart</a></h3>
-      <p>Tienda online con catálogo desde una API pública, inicio de sesión, carrito con cantidades y pago con validación de tarjeta.</p>
+      <p>Tienda online de práctica con catálogo desde una API pública, autenticación, gestión del carrito y validación de datos de pago.</p>
       <img src="https://skillicons.dev/icons?i=react,vite,bootstrap,js&theme=dark&perline=4" height="36" alt="React, Vite, Bootstrap, JavaScript" />
     </td>
     <td width="420" valign="top">
@@ -183,8 +224,8 @@ Aplico inteligencia artificial al desarrollo y a la automatización de procesos,
   </tr>
   <tr>
     <td width="420" valign="top">
-      <h3>👤 <a href="https://github.com/LuchoD90/Porfolio-React">Porfolio en React</a></h3>
-      <p>Porfolio personal que carga perfil, experiencia, proyectos y habilidades desde una API REST de prueba.</p>
+      <h3>👤 <a href="https://github.com/LuchoD90/Porfolio-React">Portfolio en React</a></h3>
+      <p>Portfolio personal dinámico que consulta experiencia, proyectos y habilidades desde una API REST de prueba.</p>
       <img src="https://skillicons.dev/icons?i=react,vite,js,css&theme=dark&perline=4" height="36" alt="React, Vite, JavaScript, CSS" />
     </td>
     <td width="420" valign="top">
@@ -254,19 +295,19 @@ Aplico inteligencia artificial al desarrollo y a la automatización de procesos,
   <tr>
     <td align="center" width="210" valign="top">
       <img src="https://api.iconify.design/mdi/robot-outline.svg?color=%232C9CDB" width="48" height="48" alt="Agentes de IA" /><br /><br />
-      <b>Agentes de IA</b><br /><sub>Flujos con Claude y Codex que revisan datos, prueban código y avisan cuando algo falla</sub>
+      <b>Agentes de IA</b><br /><sub>Orquestación de agentes, modelos locales y comunicación segura entre asistentes</sub>
     </td>
     <td align="center" width="210" valign="top">
       <img src="https://cdn.simpleicons.org/googleappsscript/4285F4" width="48" height="48" alt="Google Apps Script" /><br /><br />
-      <b>Automatización de procesos</b><br /><sub>Apps Script de punta a punta: disparadores, auditorías y reportes automáticos</sub>
+      <b>Automatización de procesos</b><br /><sub>Disparadores, APIs, webhooks, auditorías y reportes automáticos</sub>
     </td>
     <td align="center" width="210" valign="top">
       <img src="https://cdn.simpleicons.org/cloudflareworkers/F38020" width="48" height="48" alt="Cloudflare Workers" /><br /><br />
-      <b>TypeScript en la nube</b><br /><sub>Servicios en Cloudflare Workers con control de acceso y pruebas</sub>
+      <b>TypeScript en la nube</b><br /><sub>Servicios en Cloudflare Workers, máquinas virtuales y despliegues reproducibles</sub>
     </td>
     <td align="center" width="210" valign="top">
       <img src="https://cdn.simpleicons.org/postgresql/4169E1" width="48" height="48" alt="PostgreSQL" /><br /><br />
-      <b>Modelado de datos</b><br /><sub>Diseño de bases y consultas SQL eficientes y fáciles de mantener</sub>
+      <b>Modelado de datos</b><br /><sub>Diseño de bases, consultas SQL eficientes y validación de integridad</sub>
     </td>
   </tr>
 </table>
